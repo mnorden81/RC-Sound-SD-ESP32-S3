@@ -1,191 +1,6724 @@
-(kicad_sch (version 20230121) (generator eeschema)
-  (uuid 512fb11d-855d-546d-8fc8-b371498939df)
-  (paper "A3")
-  (title_block (title "RC-Sound-SD-ESP32-S3 (ESP32-S3-Zero, PCM5102A, TPA3118, microSD)") (date "2026-12-10") (rev "v0.1") (company "PiperPilot")
-    (comment 1 "Entwurf - vor Layout/Bestellung pruefen, ERC in KiCad ausfuehren")
-    (comment 2 "I2S: DOUT IO2, BCLK IO3, LRCK IO4 / SD: CS IO10, MOSI IO11, SCK IO12, MISO IO13")
-    (comment 3 "Port A RX44/TX43, Port B RX7/TX8, Port C RX5/TX6"))
-  (lib_symbols (symbol "RC-Sound-SD:ESP32-S3-Zero" (pin_names (offset 1.016)) (in_bom yes) (on_board yes) (property "Reference" "U" (at 0 13.97 0) (effects (font (size 1.27 1.27)))) (property "Value" "ESP32-S3-Zero" (at 0 -13.97 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "RC-Sound-SD:ESP32-S3-Zero_THT" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "ki_description" "Waveshare ESP32-S3-Zero, 2x9 Header, Pad 1-9 links von oben, 10-18 rechts von oben, USB oben" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (symbol "ESP32-S3-Zero_0_1" (rectangle (start -10.16 12.7) (end 10.16 -12.7) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "ESP32-S3-Zero_1_1" (pin power_in line (at -15.24 10.16 0) (length 5.08) (name "5V" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin power_in line (at -15.24 7.62 0) (length 5.08) (name "GND" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27))))) (pin power_out line (at -15.24 5.08 0) (length 5.08) (name "3V3" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27))))) (pin bidirectional line (at -15.24 2.54 0) (length 5.08) (name "IO1" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27))))) (pin bidirectional line (at -15.24 0 0) (length 5.08) (name "IO2" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27))))) (pin bidirectional line (at -15.24 -2.54 0) (length 5.08) (name "IO3" (effects (font (size 1.27 1.27)))) (number "6" (effects (font (size 1.27 1.27))))) (pin bidirectional line (at -15.24 -5.08 0) (length 5.08) (name "IO4" (effects (font (size 1.27 1.27)))) (number "7" (effects (font (size 1.27 1.27))))) (pin bidirectional line (at -15.24 -7.62 0) (length 5.08) (name "IO5" (effects (font (size 1.27 1.27)))) (number "8" (effects (font (size 1.27 1.27))))) (pin bidirectional line (at -15.24 -10.16 0) (length 5.08) (name "IO6" (effects (font (size 1.27 1.27)))) (number "9" (effects (font (size 1.27 1.27))))) (pin bidirectional line (at 15.24 10.16 180) (length 5.08) (name "TX/IO43" (effects (font (size 1.27 1.27)))) (number "10" (effects (font (size 1.27 1.27))))) (pin bidirectional line (at 15.24 7.62 180) (length 5.08) (name "RX/IO44" (effects (font (size 1.27 1.27)))) (number "11" (effects (font (size 1.27 1.27))))) (pin bidirectional line (at 15.24 5.08 180) (length 5.08) (name "IO13" (effects (font (size 1.27 1.27)))) (number "12" (effects (font (size 1.27 1.27))))) (pin bidirectional line (at 15.24 2.54 180) (length 5.08) (name "IO12" (effects (font (size 1.27 1.27)))) (number "13" (effects (font (size 1.27 1.27))))) (pin bidirectional line (at 15.24 0 180) (length 5.08) (name "IO11" (effects (font (size 1.27 1.27)))) (number "14" (effects (font (size 1.27 1.27))))) (pin bidirectional line (at 15.24 -2.54 180) (length 5.08) (name "IO10" (effects (font (size 1.27 1.27)))) (number "15" (effects (font (size 1.27 1.27))))) (pin bidirectional line (at 15.24 -5.08 180) (length 5.08) (name "IO9" (effects (font (size 1.27 1.27)))) (number "16" (effects (font (size 1.27 1.27))))) (pin bidirectional line (at 15.24 -7.62 180) (length 5.08) (name "IO8" (effects (font (size 1.27 1.27)))) (number "17" (effects (font (size 1.27 1.27))))) (pin bidirectional line (at 15.24 -10.16 180) (length 5.08) (name "IO7" (effects (font (size 1.27 1.27)))) (number "18" (effects (font (size 1.27 1.27)))))) ) (symbol "RC-Sound-SD:Mod_PCM5102A" (pin_names (offset 1.016)) (in_bom yes) (on_board yes) (property "Reference" "J" (at 0 10.16 0) (effects (font (size 1.27 1.27)))) (property "Value" "Mod_PCM5102A" (at 0 -10.16 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "RC-Sound-SD:Mod_PCM5102A_GY_THT" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "ki_description" "PCM5102A-DAC-Modul (GY), flach eingeloetet" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (symbol "Mod_PCM5102A_0_1" (rectangle (start -7.62 8.89) (end 7.62 -8.89) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "Mod_PCM5102A_1_1" (pin power_in line (at -12.7 6.35 0) (length 5.08) (name "VIN" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin power_in line (at -12.7 3.81 0) (length 5.08) (name "GND" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27))))) (pin input line (at -12.7 1.27 0) (length 5.08) (name "LCK" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27))))) (pin input line (at -12.7 -1.27 0) (length 5.08) (name "DIN" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27))))) (pin input line (at -12.7 -3.81 0) (length 5.08) (name "BCK" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27))))) (pin input line (at -12.7 -6.35 0) (length 5.08) (name "SCK" (effects (font (size 1.27 1.27)))) (number "6" (effects (font (size 1.27 1.27))))) (pin output line (at 12.7 6.35 180) (length 5.08) (name "L" (effects (font (size 1.27 1.27)))) (number "10" (effects (font (size 1.27 1.27))))) (pin passive line (at 12.7 3.81 180) (length 5.08) (name "G" (effects (font (size 1.27 1.27)))) (number "7" (effects (font (size 1.27 1.27))))) (pin passive line (at 12.7 1.27 180) (length 5.08) (name "G" (effects (font (size 1.27 1.27)))) (number "9" (effects (font (size 1.27 1.27))))) (pin output line (at 12.7 -1.27 180) (length 5.08) (name "R" (effects (font (size 1.27 1.27)))) (number "8" (effects (font (size 1.27 1.27)))))) ) (symbol "RC-Sound-SD:Mod_TPA3118" (pin_names (offset 1.016)) (in_bom yes) (on_board yes) (property "Reference" "J" (at 0 7.62 0) (effects (font (size 1.27 1.27)))) (property "Value" "Mod_TPA3118" (at 0 -7.62 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "RC-Sound-SD:Mod_TPA3118_HW327_THT" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "ki_description" "TPA3118 Mono-Verstaerkermodul HW-327, 8-24 V, MUTE offen" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (symbol "Mod_TPA3118_0_1" (rectangle (start -7.62 6.35) (end 7.62 -6.35) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "Mod_TPA3118_1_1" (pin input line (at -12.7 3.81 0) (length 5.08) (name "IN" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin passive line (at -12.7 1.27 0) (length 5.08) (name "GND" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27))))) (pin power_in line (at -12.7 -1.27 0) (length 5.08) (name "PWR+" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27))))) (pin power_in line (at -12.7 -3.81 0) (length 5.08) (name "PWR-" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27))))) (pin output line (at 12.7 3.81 180) (length 5.08) (name "OUT+" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27))))) (pin output line (at 12.7 1.27 180) (length 5.08) (name "OUT-" (effects (font (size 1.27 1.27)))) (number "6" (effects (font (size 1.27 1.27)))))) ) (symbol "RC-Sound-SD:Mod_microSD" (pin_names (offset 1.016)) (in_bom yes) (on_board yes) (property "Reference" "J" (at 0 10.16 0) (effects (font (size 1.27 1.27)))) (property "Value" "Mod_microSD" (at 0 -10.16 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "RC-Sound-SD:Mod_microSD_SPI_THT" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "ki_description" "microSD-Modul SPI 6-polig, 3,3-V-Typ ohne Regler" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (symbol "Mod_microSD_0_1" (rectangle (start -7.62 8.89) (end 7.62 -8.89) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "Mod_microSD_1_1" (pin power_in line (at -12.7 6.35 0) (length 5.08) (name "VCC" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin input line (at -12.7 3.81 0) (length 5.08) (name "CS" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27))))) (pin input line (at -12.7 1.27 0) (length 5.08) (name "MOSI" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27))))) (pin input line (at -12.7 -1.27 0) (length 5.08) (name "SCK" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27))))) (pin output line (at -12.7 -3.81 0) (length 5.08) (name "MISO" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27))))) (pin power_in line (at -12.7 -6.35 0) (length 5.08) (name "GND" (effects (font (size 1.27 1.27)))) (number "6" (effects (font (size 1.27 1.27)))))) ) (symbol "RC-Sound-SD:Conn_UART_A" (pin_names (offset 1.016)) (in_bom yes) (on_board yes) (property "Reference" "CN" (at 0 7.62 0) (effects (font (size 1.27 1.27)))) (property "Value" "Conn_UART_A" (at 0 -7.62 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "Connector_JST:JST_PH_S4B-PH-K_1x04_P2.00mm_Horizontal" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "ki_description" "UART-Port A (Eingang, Empfaenger), JST PH 4" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (symbol "Conn_UART_A_0_1" (rectangle (start -5.08 6.35) (end 5.08 -6.35) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "Conn_UART_A_1_1" (pin passive line (at -10.16 3.81 0) (length 5.08) (name "GND" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin passive line (at -10.16 1.27 0) (length 5.08) (name "+5V" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27))))) (pin passive line (at -10.16 -1.27 0) (length 5.08) (name "RX" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27))))) (pin passive line (at -10.16 -3.81 0) (length 5.08) (name "TX" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))) ) (symbol "RC-Sound-SD:Conn_UART" (pin_names (offset 1.016)) (in_bom yes) (on_board yes) (property "Reference" "J" (at 0 7.62 0) (effects (font (size 1.27 1.27)))) (property "Value" "Conn_UART" (at 0 -7.62 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "Connector_JST:JST_PH_S4B-PH-K_1x04_P2.00mm_Horizontal" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "ki_description" "UART-Port B/C, JST PH 4" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (symbol "Conn_UART_0_1" (rectangle (start -5.08 6.35) (end 5.08 -6.35) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "Conn_UART_1_1" (pin passive line (at -10.16 3.81 0) (length 5.08) (name "GND" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin passive line (at -10.16 1.27 0) (length 5.08) (name "+5V" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27))))) (pin passive line (at -10.16 -1.27 0) (length 5.08) (name "TX" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27))))) (pin passive line (at -10.16 -3.81 0) (length 5.08) (name "RX" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))) ) (symbol "RC-Sound-SD:Conn_VLOAD" (pin_names (offset 1.016)) (in_bom yes) (on_board yes) (property "Reference" "CN" (at 0 5.08 0) (effects (font (size 1.27 1.27)))) (property "Value" "Conn_VLOAD" (at 0 -5.08 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "Connector_JST:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "ki_description" "Versorgung Verstaerker 8-12 V (3S), JST PH 2" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (symbol "Conn_VLOAD_0_1" (rectangle (start -5.08 3.81) (end 5.08 -3.81) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "Conn_VLOAD_1_1" (pin passive line (at 10.16 1.27 180) (length 5.08) (name "V+" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27))))) (pin passive line (at 10.16 -1.27 180) (length 5.08) (name "GND" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))) ) (symbol "RC-Sound-SD:Conn_Speaker" (pin_names (offset 1.016)) (in_bom yes) (on_board yes) (property "Reference" "CN" (at 0 5.08 0) (effects (font (size 1.27 1.27)))) (property "Value" "Conn_Speaker" (at 0 -5.08 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "Connector_JST:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "ki_description" "Lautsprecher 4-8 Ohm, JST PH 2" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (symbol "Conn_Speaker_0_1" (rectangle (start -5.08 3.81) (end 5.08 -3.81) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "Conn_Speaker_1_1" (pin passive line (at -10.16 1.27 0) (length 5.08) (name "SPK+" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin passive line (at -10.16 -1.27 0) (length 5.08) (name "SPK-" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))) ) (symbol "RC-Sound-SD:R_H" (pin_names (offset 1.016)) (in_bom yes) (on_board yes) (property "Reference" "R" (at 0 2.54 0) (effects (font (size 1.27 1.27)))) (property "Value" "R_H" (at 0 -2.54 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "ki_description" "Widerstand THT" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (symbol "R_H_0_1" (rectangle (start -2.54 1.016) (end 2.54 -1.016) (stroke (width 0.254) (type default)) (fill (type none)))) (symbol "R_H_1_1" (pin passive line (at -3.81 0 0) (length 1.27) (name "~" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin passive line (at 3.81 0 180) (length 1.27) (name "~" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))) ) (symbol "RC-Sound-SD:CP_H" (pin_names (offset 1.016)) (in_bom yes) (on_board yes) (property "Reference" "C" (at 0 2.54 0) (effects (font (size 1.27 1.27)))) (property "Value" "CP_H" (at 0 -2.54 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "ki_description" "Elko, Pin 1 = Plus" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (symbol "CP_H_0_1" (polyline (pts (xy -0.508 2.032) (xy -0.508 -2.032)) (stroke (width 0.3048) (type default)) (fill (type none))) (polyline (pts (xy 0.508 2.032) (xy 0.508 -2.032)) (stroke (width 0.3048) (type default)) (fill (type none))) (polyline (pts (xy -1.778 1.524) (xy -1.778 0.508)) (stroke (width 0.1524) (type default)) (fill (type none))) (polyline (pts (xy -2.286 1.016) (xy -1.27 1.016)) (stroke (width 0.1524) (type default)) (fill (type none)))) (symbol "CP_H_1_1" (pin passive line (at -3.81 0 0) (length 3.302) (name "+" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin passive line (at 3.81 0 180) (length 3.302) (name "-" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))) ) (symbol "RC-Sound-SD:D_TVS_H" (pin_names (offset 1.016)) (in_bom yes) (on_board yes) (property "Reference" "D" (at 0 2.54 0) (effects (font (size 1.27 1.27)))) (property "Value" "D_TVS_H" (at 0 -2.54 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "Diode_THT:D_DO-15_P12.70mm_Horizontal" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "ki_description" "TVS-Diode unidirektional, Pin 1 = Kathode" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (symbol "D_TVS_H_0_1" (polyline (pts (xy -1.27 1.27) (xy -1.27 -1.27)) (stroke (width 0.254) (type default)) (fill (type none))) (polyline (pts (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27) (xy 1.27 1.27)) (stroke (width 0.254) (type default)) (fill (type none))) (polyline (pts (xy -1.27 1.27) (xy -1.778 1.778)) (stroke (width 0.254) (type default)) (fill (type none))) (polyline (pts (xy -1.27 -1.27) (xy -0.762 -1.778)) (stroke (width 0.254) (type default)) (fill (type none)))) (symbol "D_TVS_H_1_1" (pin passive line (at -3.81 0 0) (length 2.54) (name "K" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin passive line (at 3.81 0 180) (length 2.54) (name "A" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))) ) (symbol "power:GND" (power) (pin_names (offset 0)) (in_bom yes) (on_board yes) (property "Reference" "#PWR" (at 0 -6.35 0) (effects (font (size 1.27 1.27)) hide)) (property "Value" "GND" (at 0 -3.81 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (symbol "GND_0_1" (polyline (pts (xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)) (stroke (width 0) (type default)) (fill (type none)))) (symbol "GND_1_1" (pin power_in line (at 0 0 270) (length 0) hide (name "GND" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))))) (symbol "power:+5V" (power) (pin_names (offset 0)) (in_bom yes) (on_board yes) (property "Reference" "#PWR" (at 0 -3.81 0) (effects (font (size 1.27 1.27)) hide)) (property "Value" "+5V" (at 0 3.556 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (symbol "+5V_0_1" (polyline (pts (xy -0.762 1.27) (xy 0 2.54)) (stroke (width 0) (type default)) (fill (type none))) (polyline (pts (xy 0 0) (xy 0 2.54)) (stroke (width 0) (type default)) (fill (type none))) (polyline (pts (xy 0 2.54) (xy 0.762 1.27)) (stroke (width 0) (type default)) (fill (type none)))) (symbol "+5V_1_1" (pin power_in line (at 0 0 90) (length 0) hide (name "+5V" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))))) (symbol "power:+3V3" (power) (pin_names (offset 0)) (in_bom yes) (on_board yes) (property "Reference" "#PWR" (at 0 -3.81 0) (effects (font (size 1.27 1.27)) hide)) (property "Value" "+3V3" (at 0 3.556 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (symbol "+3V3_0_1" (polyline (pts (xy -0.762 1.27) (xy 0 2.54)) (stroke (width 0) (type default)) (fill (type none))) (polyline (pts (xy 0 0) (xy 0 2.54)) (stroke (width 0) (type default)) (fill (type none))) (polyline (pts (xy 0 2.54) (xy 0.762 1.27)) (stroke (width 0) (type default)) (fill (type none)))) (symbol "+3V3_1_1" (pin power_in line (at 0 0 90) (length 0) hide (name "+3V3" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))))) (symbol "power:PWR_FLAG" (power) (pin_numbers hide) (pin_names (offset 0) hide) (in_bom yes) (on_board yes) (property "Reference" "#FLG" (at 0 1.905 0) (effects (font (size 1.27 1.27)) hide)) (property "Value" "PWR_FLAG" (at 0 3.81 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "~" (at 0 0 0) (effects (font (size 1.27 1.27)) hide)) (symbol "PWR_FLAG_0_0" (pin power_out line (at 0 0 90) (length 0) (name "pwr" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))) (symbol "PWR_FLAG_0_1" (polyline (pts (xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)) (stroke (width 0) (type default)) (fill (type none))))))
-  (symbol (lib_id "RC-Sound-SD:ESP32-S3-Zero") (at 190.5 110.49 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 5a3350bb-a5ea-5f7b-bc51-89ace1129575) (property "Reference" "U1" (at 190.5 96.52 0) (effects (font (size 1.27 1.27)))) (property "Value" "ESP32-S3-Zero" (at 190.5 124.99 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "RC-Sound-SD:ESP32-S3-Zero_THT" (at 190.5 110.49 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "" (at 190.5 110.49 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid 453d87a2-86e0-5fc6-9bdf-5f13ae205faa)) (pin "2" (uuid 91caa3a0-8ffe-5948-aa84-d8670f04b66a)) (pin "3" (uuid 48a6940f-2355-594d-ac4c-ad45d09df7d6)) (pin "4" (uuid 9b3fd2c2-1847-5c1f-a563-28f85fa83e95)) (pin "5" (uuid 303ae25b-c541-5286-9b70-fb6187864bb8)) (pin "6" (uuid 79effea8-7d35-5be1-a4d2-3ba56dc19860)) (pin "7" (uuid 6460d950-4d06-5bc1-8e9c-0c1e24b32f0b)) (pin "8" (uuid ad3ff499-8b15-57d4-b512-2a2715b012dc)) (pin "9" (uuid 8c8fb2be-e952-57d6-8da5-f7f12daa8173)) (pin "10" (uuid 00269cf9-fedf-57f4-a695-b1093d782fbd)) (pin "11" (uuid 49d27005-0623-5ce4-977b-53b6ffdbb0d2)) (pin "12" (uuid 33a9a5e8-ef1b-53d9-9270-f0eb76b59ea0)) (pin "13" (uuid 3e994fc6-35f1-538f-b526-4f22aff3ff8e)) (pin "14" (uuid a6089973-306f-5c2e-9a61-d11cf1843cec)) (pin "15" (uuid 154da579-9d28-5d53-b610-13e4e0c71712)) (pin "16" (uuid fe23f86f-f77e-5a45-82c6-83f3f8e572a3)) (pin "17" (uuid d46d6110-8c10-54a3-af5f-2357bd92366a)) (pin "18" (uuid 0946941b-44d3-5111-a931-9a9d883fab0c)) (instances (project "RC-Sound-SD-ESP32-S3" (path "/512fb11d-855d-546d-8fc8-b371498939df" (reference "U1") (unit 1)))))
-  (wire (pts (xy 175.26 100.33) (xy 170.18 100.33)) (stroke (width 0) (type default)) (uuid b35948f2-e947-5204-89d0-17d12c4b58d0))
-  (symbol (lib_id "power:+5V") (at 170.18 100.33 90) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid 6c3c2ec5-dcb2-5787-8794-e4dff1d43238) (property "Reference" "#PWR01" (at 170.18 103.33 0) (effects (font (size 1.27 1.27)) hide)) (property "Value" "+5V" (at 164.58 100.33 90) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 170.18 100.33 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "" (at 170.18 100.33 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid e44189ca-2cee-5574-8d55-2c5b6bd00863)) (instances (project "RC-Sound-SD-ESP32-S3" (path "/512fb11d-855d-546d-8fc8-b371498939df" (reference "#PWR01") (unit 1)))))
-  (wire (pts (xy 175.26 102.87) (xy 170.18 102.87)) (stroke (width 0) (type default)) (uuid 11aad4f4-ea65-5bbd-87a1-15b9a337a90f))
-  (symbol (lib_id "power:GND") (at 170.18 102.87 270) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid 11c037bb-9ba3-531d-bfb1-07bc448c5ce6) (property "Reference" "#PWR02" (at 170.18 105.87 0) (effects (font (size 1.27 1.27)) hide)) (property "Value" "GND" (at 164.58 102.87 90) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 170.18 102.87 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "" (at 170.18 102.87 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid e91e1856-1ab8-5050-b5f2-da06912c85d5)) (instances (project "RC-Sound-SD-ESP32-S3" (path "/512fb11d-855d-546d-8fc8-b371498939df" (reference "#PWR02") (unit 1)))))
-  (wire (pts (xy 175.26 105.41) (xy 170.18 105.41)) (stroke (width 0) (type default)) (uuid 28a4f156-5e52-58db-9943-8058ad18dc38))
-  (symbol (lib_id "power:+3V3") (at 170.18 105.41 90) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid 17184110-3950-5cd6-b785-359f6c3cddf9) (property "Reference" "#PWR03" (at 170.18 108.41 0) (effects (font (size 1.27 1.27)) hide)) (property "Value" "+3V3" (at 164.58 105.41 90) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 170.18 105.41 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "" (at 170.18 105.41 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid 64db574b-5a63-58e6-b2e4-6032bedfb26e)) (instances (project "RC-Sound-SD-ESP32-S3" (path "/512fb11d-855d-546d-8fc8-b371498939df" (reference "#PWR03") (unit 1)))))
-  (no_connect (at 175.26 107.95) (uuid 4e2d3fcb-0dd6-5ee3-9997-dc21d5ddd16d))
-  (wire (pts (xy 175.26 110.49) (xy 170.18 110.49)) (stroke (width 0) (type default)) (uuid d505edf8-b589-54f6-a31e-e3c25260a5d1))
-  (label "I2S_DOUT" (at 170.18 110.49 180) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right)) (uuid fbc47ff0-b8cb-5243-b4ac-b6cd2e833ecd))
-  (wire (pts (xy 175.26 113.03) (xy 170.18 113.03)) (stroke (width 0) (type default)) (uuid a625ddab-5f66-598a-9acc-6822be04e29a))
-  (label "I2S_BCLK" (at 170.18 113.03 180) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right)) (uuid 067af64d-2c10-56fb-b1bf-eaf24ed16ea5))
-  (wire (pts (xy 175.26 115.57) (xy 170.18 115.57)) (stroke (width 0) (type default)) (uuid 3045b483-9028-5a36-af5d-f3490e1fceb5))
-  (label "I2S_LRCK" (at 170.18 115.57 180) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right)) (uuid e278402e-a3ee-513f-9388-0b07be48a674))
-  (wire (pts (xy 175.26 118.11) (xy 170.18 118.11)) (stroke (width 0) (type default)) (uuid f519db19-629a-59eb-8ca2-aec69959422f))
-  (label "UC_RX" (at 170.18 118.11 180) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right)) (uuid 41f1b664-9ef5-570f-9950-45c134632b3c))
-  (wire (pts (xy 175.26 120.65) (xy 170.18 120.65)) (stroke (width 0) (type default)) (uuid 73c0dacb-a816-5e0d-9288-c12a5539cece))
-  (label "UC_TX" (at 170.18 120.65 180) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right)) (uuid 26bfbc32-428c-5d2a-8b15-446ff61810a3))
-  (wire (pts (xy 205.74 100.33) (xy 210.82 100.33)) (stroke (width 0) (type default)) (uuid fba7bf19-2d40-53ce-bc3a-42ca45ba6469))
-  (label "UA_TX" (at 210.82 100.33 0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left)) (uuid df1a0f3d-d75e-5442-b8df-b61877e4280d))
-  (wire (pts (xy 205.74 102.87) (xy 210.82 102.87)) (stroke (width 0) (type default)) (uuid bbb721a5-4353-57ef-b812-3581017b9582))
-  (label "UA_RX" (at 210.82 102.87 0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left)) (uuid 9eab68d6-9bc8-52a7-9e71-dde902c9bc9d))
-  (wire (pts (xy 205.74 105.41) (xy 210.82 105.41)) (stroke (width 0) (type default)) (uuid 8225901d-4148-5077-9ba6-1b2e956caf43))
-  (label "SD_MISO" (at 210.82 105.41 0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left)) (uuid 0418ae8e-4bf9-5a0f-8d1d-8ed663100ebe))
-  (wire (pts (xy 205.74 107.95) (xy 210.82 107.95)) (stroke (width 0) (type default)) (uuid 6303502b-1131-55d2-8a62-0c47768c2b4c))
-  (label "SD_SCK" (at 210.82 107.95 0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left)) (uuid de6cf303-5da5-50cb-ad2f-ae8851f57e95))
-  (wire (pts (xy 205.74 110.49) (xy 210.82 110.49)) (stroke (width 0) (type default)) (uuid 0704fa22-e897-54b5-9d44-89c9c40e11b2))
-  (label "SD_MOSI" (at 210.82 110.49 0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left)) (uuid 2e812529-50e1-5236-9ff3-229085eb5933))
-  (wire (pts (xy 205.74 113.03) (xy 210.82 113.03)) (stroke (width 0) (type default)) (uuid cb7b6a67-5baf-5f54-8834-6f9851a0f7b1))
-  (label "SD_CS" (at 210.82 113.03 0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left)) (uuid cf235b75-4e3e-57d8-8141-aa92eb5286d8))
-  (no_connect (at 205.74 115.57) (uuid a4095904-7bbd-5d26-a299-f28ef90424ae))
-  (wire (pts (xy 205.74 118.11) (xy 210.82 118.11)) (stroke (width 0) (type default)) (uuid 97a963fc-a329-5a8b-9a6d-35024242086f))
-  (label "UB_TX" (at 210.82 118.11 0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left)) (uuid 9248b19c-6da1-5605-8a30-182e0e63ea5c))
-  (wire (pts (xy 205.74 120.65) (xy 210.82 120.65)) (stroke (width 0) (type default)) (uuid 97333006-ae44-5920-a305-1b64f3e6289c))
-  (label "UB_RX" (at 210.82 120.65 0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left)) (uuid ec411a58-e2a4-56b2-9177-a4d15b12f26e))
-  (symbol (lib_id "RC-Sound-SD:Mod_PCM5102A") (at 80.01 69.85 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 0fd5090f-7891-5ff4-98f3-c217461efa5f) (property "Reference" "J2" (at 80.01 59.69 0) (effects (font (size 1.27 1.27)))) (property "Value" "PCM5102A" (at 80.01 80.54 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "RC-Sound-SD:Mod_PCM5102A_GY_THT" (at 80.01 69.85 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "" (at 80.01 69.85 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid 194a0b90-d6d2-5919-9cc2-11ea974da27c)) (pin "2" (uuid 904fa094-3e8c-5577-9d03-09b8a938fedf)) (pin "3" (uuid cb760ff6-30fb-5019-973b-7d1ff7e8de1a)) (pin "4" (uuid 247324be-fbbe-59e9-82f2-8da70b084ad3)) (pin "5" (uuid 6984d4f8-a2bd-538b-9b55-554d6226bd0c)) (pin "6" (uuid 081c41f4-c8d8-503d-8897-b800c813a17e)) (pin "10" (uuid aaa0c621-fd27-5152-b0be-666ae894284d)) (pin "7" (uuid 692c86d1-f50e-59d4-aab8-fcb45e48cf61)) (pin "9" (uuid 977bae37-26fe-5890-b3d4-dd662fddd2f2)) (pin "8" (uuid 29fcfb9e-a5a6-51b5-b4fa-53e7914575a6)) (instances (project "RC-Sound-SD-ESP32-S3" (path "/512fb11d-855d-546d-8fc8-b371498939df" (reference "J2") (unit 1)))))
-  (wire (pts (xy 67.31 63.5) (xy 62.23 63.5)) (stroke (width 0) (type default)) (uuid 38115f81-ef63-5525-9d8c-c39120f4d489))
-  (symbol (lib_id "power:+5V") (at 62.23 63.5 90) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid 3e091109-2a9b-5cee-a092-c98f1f3a5d4e) (property "Reference" "#PWR04" (at 62.23 66.5 0) (effects (font (size 1.27 1.27)) hide)) (property "Value" "+5V" (at 56.63 63.5 90) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 62.23 63.5 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "" (at 62.23 63.5 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid 5beda532-b753-5be7-a7d6-20071fed2d72)) (instances (project "RC-Sound-SD-ESP32-S3" (path "/512fb11d-855d-546d-8fc8-b371498939df" (reference "#PWR04") (unit 1)))))
-  (wire (pts (xy 67.31 66.04) (xy 62.23 66.04)) (stroke (width 0) (type default)) (uuid 08705695-6a1e-5d36-a3d3-e641bd0f260b))
-  (symbol (lib_id "power:GND") (at 62.23 66.04 270) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid 3f1869f0-c717-5a7c-9c33-1e7fc2e4d046) (property "Reference" "#PWR05" (at 62.23 69.04 0) (effects (font (size 1.27 1.27)) hide)) (property "Value" "GND" (at 56.63 66.04 90) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 62.23 66.04 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "" (at 62.23 66.04 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid 0f82c6a9-d23c-5826-b5cb-f77bfa7ca02a)) (instances (project "RC-Sound-SD-ESP32-S3" (path "/512fb11d-855d-546d-8fc8-b371498939df" (reference "#PWR05") (unit 1)))))
-  (wire (pts (xy 67.31 68.58) (xy 62.23 68.58)) (stroke (width 0) (type default)) (uuid 38afc68a-cada-5f5d-bde2-823f35fd1c80))
-  (label "I2S_LRCK" (at 62.23 68.58 180) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right)) (uuid b9d50f01-891b-5867-bd79-67b958c76cff))
-  (wire (pts (xy 67.31 71.12) (xy 62.23 71.12)) (stroke (width 0) (type default)) (uuid ab840b89-7ca7-5e78-9e3d-58f35c782589))
-  (label "I2S_DOUT" (at 62.23 71.12 180) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right)) (uuid 46ed17df-8ce2-5430-90e0-e3554b17ac27))
-  (wire (pts (xy 67.31 73.66) (xy 62.23 73.66)) (stroke (width 0) (type default)) (uuid 767556f3-5a0d-572d-a69f-3171365231e7))
-  (label "I2S_BCLK" (at 62.23 73.66 180) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right)) (uuid 3eda6d0e-05f2-500f-b3ef-3ed51e23d9e1))
-  (wire (pts (xy 67.31 76.2) (xy 62.23 76.2)) (stroke (width 0) (type default)) (uuid e31e6961-1c95-509f-984e-8f064e5f9119))
-  (symbol (lib_id "power:GND") (at 62.23 76.2 270) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid eff03501-7f79-56ed-be9a-13d6e2807ee2) (property "Reference" "#PWR06" (at 62.23 79.2 0) (effects (font (size 1.27 1.27)) hide)) (property "Value" "GND" (at 56.63 76.2 90) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 62.23 76.2 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "" (at 62.23 76.2 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid c6fbc1fe-b24b-5acd-ad2c-3937eeb69c56)) (instances (project "RC-Sound-SD-ESP32-S3" (path "/512fb11d-855d-546d-8fc8-b371498939df" (reference "#PWR06") (unit 1)))))
-  (wire (pts (xy 92.71 63.5) (xy 97.79 63.5)) (stroke (width 0) (type default)) (uuid 83579c2e-aaa6-505a-bb90-99f48a429beb))
-  (label "AUDIO_MONO" (at 97.79 63.5 0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left)) (uuid 0485a297-3239-5846-881a-cdafa7b59a38))
-  (wire (pts (xy 92.71 66.04) (xy 97.79 66.04)) (stroke (width 0) (type default)) (uuid bb9f0181-ae34-5520-8288-dd38fa405c48))
-  (symbol (lib_id "power:GND") (at 97.79 66.04 90) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid ee21f8cf-054d-5316-b430-a0e3d539cdcd) (property "Reference" "#PWR07" (at 97.79 69.04 0) (effects (font (size 1.27 1.27)) hide)) (property "Value" "GND" (at 103.39 66.04 90) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 97.79 66.04 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "" (at 97.79 66.04 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid d44a8eaa-7533-5444-b5f3-933c34c55904)) (instances (project "RC-Sound-SD-ESP32-S3" (path "/512fb11d-855d-546d-8fc8-b371498939df" (reference "#PWR07") (unit 1)))))
-  (wire (pts (xy 92.71 68.58) (xy 97.79 68.58)) (stroke (width 0) (type default)) (uuid a5380c0c-a210-5295-86f4-7fbcf9d92326))
-  (symbol (lib_id "power:GND") (at 97.79 68.58 90) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid 3ef971cb-4990-5a19-bad4-52361c8e3b93) (property "Reference" "#PWR08" (at 97.79 71.58 0) (effects (font (size 1.27 1.27)) hide)) (property "Value" "GND" (at 103.39 68.58 90) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 97.79 68.58 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "" (at 97.79 68.58 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid 1bb4dde4-5ee4-5433-9e23-21d3f3102573)) (instances (project "RC-Sound-SD-ESP32-S3" (path "/512fb11d-855d-546d-8fc8-b371498939df" (reference "#PWR08") (unit 1)))))
-  (no_connect (at 92.71 71.12) (uuid 33370632-c279-59fb-a455-938864d12213))
-  (symbol (lib_id "RC-Sound-SD:Mod_TPA3118") (at 80.01 119.38 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid cb9104f0-00b4-56c3-95e9-09a3a19b3869) (property "Reference" "J11" (at 80.01 111.76 0) (effects (font (size 1.27 1.27)))) (property "Value" "TPA3118 HW-327" (at 80.01 127.53 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "RC-Sound-SD:Mod_TPA3118_HW327_THT" (at 80.01 119.38 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "" (at 80.01 119.38 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid 08e95b23-8d0c-5202-a6ee-8d911e17e73a)) (pin "2" (uuid 5cc7a122-a84c-5b92-aec3-1839ba08c6bb)) (pin "3" (uuid 49dd1de3-27f7-5be7-a0e1-e6d082a1d0a0)) (pin "4" (uuid ec602697-34c0-572a-ba52-109ef06a0a60)) (pin "5" (uuid 9df5baa6-891f-5089-a8a8-eb8454cefca5)) (pin "6" (uuid 1fe89bb1-55b5-52c1-8d10-c2f94de89927)) (instances (project "RC-Sound-SD-ESP32-S3" (path "/512fb11d-855d-546d-8fc8-b371498939df" (reference "J11") (unit 1)))))
-  (wire (pts (xy 67.31 115.57) (xy 62.23 115.57)) (stroke (width 0) (type default)) (uuid 82f57ef7-ca13-5756-8b01-03b7992d3a71))
-  (label "AUDIO_MONO" (at 62.23 115.57 180) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right)) (uuid 13dcb58c-0cdc-5259-b049-fb81e7faa746))
-  (wire (pts (xy 67.31 118.11) (xy 62.23 118.11)) (stroke (width 0) (type default)) (uuid 92e9c533-3081-50e0-96c4-c6542c86b1db))
-  (symbol (lib_id "power:GND") (at 62.23 118.11 270) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid 2149c87e-ae4a-5db7-9c67-9e1ea933c9bd) (property "Reference" "#PWR09" (at 62.23 121.11 0) (effects (font (size 1.27 1.27)) hide)) (property "Value" "GND" (at 56.63 118.11 90) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 62.23 118.11 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "" (at 62.23 118.11 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid 715a50f0-7c43-5808-9f4f-b19db0d92a91)) (instances (project "RC-Sound-SD-ESP32-S3" (path "/512fb11d-855d-546d-8fc8-b371498939df" (reference "#PWR09") (unit 1)))))
-  (wire (pts (xy 67.31 120.65) (xy 62.23 120.65)) (stroke (width 0) (type default)) (uuid 1bc1888e-f107-5101-9f9a-dfc55ac66278))
-  (label "VLOAD" (at 62.23 120.65 180) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right)) (uuid 1e1790b0-1062-58f6-9734-e0cf79127fb9))
-  (wire (pts (xy 67.31 123.19) (xy 62.23 123.19)) (stroke (width 0) (type default)) (uuid e6d6acf6-def5-5f22-879f-6746f56fccf5))
-  (symbol (lib_id "power:GND") (at 62.23 123.19 270) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid f78cae16-23ea-5b0f-83ca-bf6a7e0326e6) (property "Reference" "#PWR10" (at 62.23 126.19 0) (effects (font (size 1.27 1.27)) hide)) (property "Value" "GND" (at 56.63 123.19 90) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 62.23 123.19 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "" (at 62.23 123.19 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid 2acb3992-3429-5f5b-af14-dc3f50154aae)) (instances (project "RC-Sound-SD-ESP32-S3" (path "/512fb11d-855d-546d-8fc8-b371498939df" (reference "#PWR10") (unit 1)))))
-  (wire (pts (xy 92.71 115.57) (xy 97.79 115.57)) (stroke (width 0) (type default)) (uuid fa6c0407-7e13-598f-8107-0426f29b7892))
-  (label "SPK+" (at 97.79 115.57 0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left)) (uuid bcbff8f5-fdf1-55c7-a00a-3d17ca4a3bf9))
-  (wire (pts (xy 92.71 118.11) (xy 97.79 118.11)) (stroke (width 0) (type default)) (uuid edf33759-2592-5ce3-b10c-2772425660c9))
-  (label "SPK-" (at 97.79 118.11 0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left)) (uuid 332327a6-cc60-547b-963f-9739be897906))
-  (symbol (lib_id "RC-Sound-SD:Conn_Speaker") (at 80.01 154.94 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid d22bcb3e-e959-55b8-83a4-fe78211d81e4) (property "Reference" "CN4" (at 80.01 149.86 0) (effects (font (size 1.27 1.27)))) (property "Value" "Lautsprecher" (at 80.01 160.55 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "Connector_JST:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal" (at 80.01 154.94 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "" (at 80.01 154.94 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid 620379f3-0a10-5921-af1b-43f80253cab4)) (pin "2" (uuid 41b9dde6-5158-56bf-9db1-5ecb1bee7bb3)) (instances (project "RC-Sound-SD-ESP32-S3" (path "/512fb11d-855d-546d-8fc8-b371498939df" (reference "CN4") (unit 1)))))
-  (wire (pts (xy 69.85 153.67) (xy 64.77 153.67)) (stroke (width 0) (type default)) (uuid 08cdd580-8ec0-59dc-98fe-13c9232c3995))
-  (label "SPK+" (at 64.77 153.67 180) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right)) (uuid efe937aa-4fe5-55f9-8b43-c936f5fa44d1))
-  (wire (pts (xy 69.85 156.21) (xy 64.77 156.21)) (stroke (width 0) (type default)) (uuid 4c72b524-5858-5880-b197-40ff98e59e46))
-  (label "SPK-" (at 64.77 156.21 180) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right)) (uuid a216332b-b1d1-5d3d-8321-51107088e4fb))
-  (symbol (lib_id "RC-Sound-SD:Conn_VLOAD") (at 49.53 199.39 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid bcb8b09a-d0e9-5cfa-af7e-23fd2b8ce7f7) (property "Reference" "CN2" (at 49.53 194.31 0) (effects (font (size 1.27 1.27)))) (property "Value" "VLOAD 8-12V" (at 49.53 205 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "Connector_JST:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal" (at 49.53 199.39 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "" (at 49.53 199.39 0) (effects (font (size 1.27 1.27)) hide)) (pin "2" (uuid d55376d8-b128-5fcf-8fc4-36dddf23f4fe)) (pin "1" (uuid 5e02035b-9b0a-540a-a1e9-4278b01f4fc7)) (instances (project "RC-Sound-SD-ESP32-S3" (path "/512fb11d-855d-546d-8fc8-b371498939df" (reference "CN2") (unit 1)))))
-  (wire (pts (xy 59.69 198.12) (xy 64.77 198.12)) (stroke (width 0) (type default)) (uuid 1846f1a1-a248-5516-9988-efbe5570aa10))
-  (label "VLOAD" (at 64.77 198.12 0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left)) (uuid b77011ea-2c44-5e51-bb7b-6d67a62d32d0))
-  (wire (pts (xy 59.69 200.66) (xy 64.77 200.66)) (stroke (width 0) (type default)) (uuid 57b11771-8587-5e05-8d51-3f5f41ad144e))
-  (symbol (lib_id "power:GND") (at 64.77 200.66 90) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid 6dbc44a0-c1f8-5059-a0e2-69cffa756cf3) (property "Reference" "#PWR11" (at 64.77 203.66 0) (effects (font (size 1.27 1.27)) hide)) (property "Value" "GND" (at 70.37 200.66 90) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 64.77 200.66 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "" (at 64.77 200.66 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid f76b4c28-6fca-5d48-b5bd-13cb739fc17c)) (instances (project "RC-Sound-SD-ESP32-S3" (path "/512fb11d-855d-546d-8fc8-b371498939df" (reference "#PWR11") (unit 1)))))
-  (symbol (lib_id "RC-Sound-SD:D_TVS_H") (at 95.25 195.58 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 697444a3-f7df-514c-87d2-cbf88e2980c4) (property "Reference" "D1" (at 95.25 193.04 0) (effects (font (size 1.27 1.27)))) (property "Value" "P6KE15A" (at 95.25 198.12 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "Diode_THT:D_DO-15_P12.70mm_Horizontal" (at 95.25 195.58 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "" (at 95.25 195.58 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid d4628b34-128e-5ddf-b8f9-a65d1899cd1d)) (pin "2" (uuid 1605a97b-4787-526c-b181-6ad5cc8177ca)) (instances (project "RC-Sound-SD-ESP32-S3" (path "/512fb11d-855d-546d-8fc8-b371498939df" (reference "D1") (unit 1)))))
-  (wire (pts (xy 91.44 195.58) (xy 86.36 195.58)) (stroke (width 0) (type default)) (uuid 03874e35-1a68-5222-836f-e01309674c15))
-  (label "VLOAD" (at 86.36 195.58 180) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right)) (uuid 8bea07cf-cffe-5245-b29a-f8ca45f4d385))
-  (wire (pts (xy 99.06 195.58) (xy 104.14 195.58)) (stroke (width 0) (type default)) (uuid b03d065d-39cd-57cc-ba48-0982bf637a70))
-  (symbol (lib_id "power:GND") (at 104.14 195.58 90) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid 8d3c0b57-d1d6-54d8-acdb-03f8e867ec93) (property "Reference" "#PWR12" (at 104.14 198.58 0) (effects (font (size 1.27 1.27)) hide)) (property "Value" "GND" (at 109.74 195.58 90) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 104.14 195.58 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "" (at 104.14 195.58 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid 2a5e05fd-1679-595a-aeb6-8bb8274a2a83)) (instances (project "RC-Sound-SD-ESP32-S3" (path "/512fb11d-855d-546d-8fc8-b371498939df" (reference "#PWR12") (unit 1)))))
-  (symbol (lib_id "RC-Sound-SD:CP_H") (at 95.25 209.55 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid db2aba0b-f43c-5f57-b2ca-29294cf850d6) (property "Reference" "C1" (at 95.25 207.01 0) (effects (font (size 1.27 1.27)))) (property "Value" "470u/35V" (at 95.25 212.09 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm" (at 95.25 209.55 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "" (at 95.25 209.55 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid a48f855b-1e45-5f99-9621-2690d37443e1)) (pin "2" (uuid 815c6e62-4d5e-5f89-abfa-edc28ed503fe)) (instances (project "RC-Sound-SD-ESP32-S3" (path "/512fb11d-855d-546d-8fc8-b371498939df" (reference "C1") (unit 1)))))
-  (wire (pts (xy 91.44 209.55) (xy 86.36 209.55)) (stroke (width 0) (type default)) (uuid 33152625-aae5-514d-8ff1-496ef34bb047))
-  (label "VLOAD" (at 86.36 209.55 180) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right)) (uuid b773c593-2989-5a66-8109-5cd7d86d5f66))
-  (wire (pts (xy 99.06 209.55) (xy 104.14 209.55)) (stroke (width 0) (type default)) (uuid 29f7fc02-6a98-5cb2-97fc-925701161d41))
-  (symbol (lib_id "power:GND") (at 104.14 209.55 90) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid 237c4369-fe2e-5425-a57b-1a5a760db142) (property "Reference" "#PWR13" (at 104.14 212.55 0) (effects (font (size 1.27 1.27)) hide)) (property "Value" "GND" (at 109.74 209.55 90) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 104.14 209.55 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "" (at 104.14 209.55 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid 54d78d7d-090d-5f49-bfb6-1507198c2afb)) (instances (project "RC-Sound-SD-ESP32-S3" (path "/512fb11d-855d-546d-8fc8-b371498939df" (reference "#PWR13") (unit 1)))))
-  (symbol (lib_id "RC-Sound-SD:CP_H") (at 190.5 165.1 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid cfb5df85-3dbb-51c6-85d1-288a62c38cec) (property "Reference" "C2" (at 190.5 162.56 0) (effects (font (size 1.27 1.27)))) (property "Value" "100u/10V" (at 190.5 167.64 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "Capacitor_THT:CP_Radial_D6.3mm_P2.50mm" (at 190.5 165.1 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "" (at 190.5 165.1 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid 33f2dc36-7b33-5e17-a345-fbc81c52119a)) (pin "2" (uuid 7c975d63-cc83-5e71-b996-fb6e2b6d138a)) (instances (project "RC-Sound-SD-ESP32-S3" (path "/512fb11d-855d-546d-8fc8-b371498939df" (reference "C2") (unit 1)))))
-  (wire (pts (xy 186.69 165.1) (xy 181.61 165.1)) (stroke (width 0) (type default)) (uuid 0dc174a7-60e4-5c0a-9ad3-ab99ca34bc20))
-  (symbol (lib_id "power:+5V") (at 181.61 165.1 90) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid 003cc8a8-9744-555d-bbd3-4cec1bc6a3c8) (property "Reference" "#PWR14" (at 181.61 168.1 0) (effects (font (size 1.27 1.27)) hide)) (property "Value" "+5V" (at 176.01 165.1 90) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 181.61 165.1 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "" (at 181.61 165.1 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid febb2f28-4408-5ee0-9000-7840a1329acf)) (instances (project "RC-Sound-SD-ESP32-S3" (path "/512fb11d-855d-546d-8fc8-b371498939df" (reference "#PWR14") (unit 1)))))
-  (wire (pts (xy 194.31 165.1) (xy 199.39 165.1)) (stroke (width 0) (type default)) (uuid 963860bd-cec2-5702-8733-952fadbff5ed))
-  (symbol (lib_id "power:GND") (at 199.39 165.1 90) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid fe345ff4-6974-541b-8f89-5bedf5d175e0) (property "Reference" "#PWR15" (at 199.39 168.1 0) (effects (font (size 1.27 1.27)) hide)) (property "Value" "GND" (at 204.99 165.1 90) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 199.39 165.1 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "" (at 199.39 165.1 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid 5f71ef2f-a917-5730-afbf-a6f2f993ef47)) (instances (project "RC-Sound-SD-ESP32-S3" (path "/512fb11d-855d-546d-8fc8-b371498939df" (reference "#PWR15") (unit 1)))))
-  (symbol (lib_id "RC-Sound-SD:R_H") (at 270.51 69.85 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 79f57451-7d9c-5c3e-92ef-1d28d70ebebb) (property "Reference" "R1" (at 270.51 67.31 0) (effects (font (size 1.27 1.27)))) (property "Value" "100" (at 270.51 72.39 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal" (at 270.51 69.85 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "" (at 270.51 69.85 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid 933dc1af-76be-5861-a455-5deaf7fbc789)) (pin "2" (uuid 2bf3fe41-5df1-567e-b941-6857ac15e62b)) (instances (project "RC-Sound-SD-ESP32-S3" (path "/512fb11d-855d-546d-8fc8-b371498939df" (reference "R1") (unit 1)))))
-  (wire (pts (xy 266.7 69.85) (xy 264.16 69.85)) (stroke (width 0) (type default)) (uuid 16024d0f-bb7b-5d5f-ba49-e82d3679bcff))
-  (label "UA_RX" (at 264.16 69.85 180) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right)) (uuid 0f4c5ad9-43f2-5dba-9dc9-bbc981fb0df3))
-  (wire (pts (xy 274.32 69.85) (xy 276.86 69.85)) (stroke (width 0) (type default)) (uuid e45a9c5a-2261-5eae-aa27-860b7c253cef))
-  (label "PA_RX" (at 276.86 69.85 0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left)) (uuid 9a60feef-6cd2-5bc0-9c7b-d43ce165d375))
-  (symbol (lib_id "RC-Sound-SD:R_H") (at 270.51 80.01 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 503dd00c-48e6-5171-8184-fc2245eae52d) (property "Reference" "R2" (at 270.51 77.47 0) (effects (font (size 1.27 1.27)))) (property "Value" "100" (at 270.51 82.55 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal" (at 270.51 80.01 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "" (at 270.51 80.01 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid 51ebb601-0850-50bc-a97e-8e766b3a4760)) (pin "2" (uuid a2420c14-6215-5d21-86e9-7ad8ef27a57b)) (instances (project "RC-Sound-SD-ESP32-S3" (path "/512fb11d-855d-546d-8fc8-b371498939df" (reference "R2") (unit 1)))))
-  (wire (pts (xy 266.7 80.01) (xy 264.16 80.01)) (stroke (width 0) (type default)) (uuid a4e61e58-81a4-54da-aa15-014d0ca32532))
-  (label "UA_TX" (at 264.16 80.01 180) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right)) (uuid a605a95c-1349-5d7a-9b98-121aef6f2d4d))
-  (wire (pts (xy 274.32 80.01) (xy 276.86 80.01)) (stroke (width 0) (type default)) (uuid 4ae2a3d4-bdee-5c2a-9ee0-997325f630a0))
-  (label "PA_TX" (at 276.86 80.01 0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left)) (uuid f341bd58-23f1-5754-a692-8b1f6efe0968))
-  (symbol (lib_id "RC-Sound-SD:R_H") (at 270.51 90.17 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 35636d45-06b0-5977-93bc-097257ca0ecb) (property "Reference" "R3" (at 270.51 87.63 0) (effects (font (size 1.27 1.27)))) (property "Value" "100" (at 270.51 92.71 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal" (at 270.51 90.17 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "" (at 270.51 90.17 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid 7585424c-69f4-57f3-88d6-bbbf732d89d9)) (pin "2" (uuid 85cb8244-4bfd-5c10-984b-8cda5f312a10)) (instances (project "RC-Sound-SD-ESP32-S3" (path "/512fb11d-855d-546d-8fc8-b371498939df" (reference "R3") (unit 1)))))
-  (wire (pts (xy 266.7 90.17) (xy 264.16 90.17)) (stroke (width 0) (type default)) (uuid 34319ed2-61f6-582e-921a-d679cecc9418))
-  (label "UB_RX" (at 264.16 90.17 180) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right)) (uuid c6218bf5-0a7f-55da-a2b9-398895c46eaa))
-  (wire (pts (xy 274.32 90.17) (xy 276.86 90.17)) (stroke (width 0) (type default)) (uuid 5959185d-cc8d-5f1d-b8c3-252ed7316271))
-  (label "PB_RX" (at 276.86 90.17 0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left)) (uuid c22ac618-4dbd-5b69-bba4-163ea0307436))
-  (symbol (lib_id "RC-Sound-SD:R_H") (at 270.51 100.33 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 85bad6f7-9090-5989-afe3-eecd587b28d9) (property "Reference" "R4" (at 270.51 97.79 0) (effects (font (size 1.27 1.27)))) (property "Value" "100" (at 270.51 102.87 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal" (at 270.51 100.33 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "" (at 270.51 100.33 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid 84b83ed4-4618-5c31-911f-9082fd61ac4c)) (pin "2" (uuid 57a3e7ae-71f0-5c46-a402-2ad2f9958b6c)) (instances (project "RC-Sound-SD-ESP32-S3" (path "/512fb11d-855d-546d-8fc8-b371498939df" (reference "R4") (unit 1)))))
-  (wire (pts (xy 266.7 100.33) (xy 264.16 100.33)) (stroke (width 0) (type default)) (uuid 6563283f-e030-5713-b192-128b141861fb))
-  (label "UB_TX" (at 264.16 100.33 180) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right)) (uuid d654f4d0-609a-5099-b6b8-e3eb8c3b2941))
-  (wire (pts (xy 274.32 100.33) (xy 276.86 100.33)) (stroke (width 0) (type default)) (uuid 019df901-fb8a-5a40-8287-ea2dd7d6750f))
-  (label "PB_TX" (at 276.86 100.33 0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left)) (uuid 0e15a742-f3fa-59ba-80d7-d19302126a68))
-  (symbol (lib_id "RC-Sound-SD:R_H") (at 270.51 110.49 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 8a0db84a-5c96-5c86-a165-873941796c8a) (property "Reference" "R5" (at 270.51 107.95 0) (effects (font (size 1.27 1.27)))) (property "Value" "100" (at 270.51 113.03 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal" (at 270.51 110.49 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "" (at 270.51 110.49 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid fb87bbcd-76e3-555e-94b7-06c4572f8a52)) (pin "2" (uuid cad4d00b-29c6-5b18-b875-fba08441142b)) (instances (project "RC-Sound-SD-ESP32-S3" (path "/512fb11d-855d-546d-8fc8-b371498939df" (reference "R5") (unit 1)))))
-  (wire (pts (xy 266.7 110.49) (xy 264.16 110.49)) (stroke (width 0) (type default)) (uuid 67d2aea8-ad06-5cc0-bf19-45cd13f4f487))
-  (label "UC_RX" (at 264.16 110.49 180) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right)) (uuid 0b7d523f-145a-5934-a1b9-f5309d7ff939))
-  (wire (pts (xy 274.32 110.49) (xy 276.86 110.49)) (stroke (width 0) (type default)) (uuid 78b939eb-e8e1-5773-8dbf-c945e0391482))
-  (label "PC_RX" (at 276.86 110.49 0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left)) (uuid bd18276c-05c1-5f39-a76d-c8137f4eb823))
-  (symbol (lib_id "RC-Sound-SD:R_H") (at 270.51 120.65 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 49befb37-e377-5bbd-83c7-23a917fc21bb) (property "Reference" "R6" (at 270.51 118.11 0) (effects (font (size 1.27 1.27)))) (property "Value" "100" (at 270.51 123.19 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal" (at 270.51 120.65 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "" (at 270.51 120.65 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid b3d4a359-5802-51c0-9871-69fc40e5596d)) (pin "2" (uuid e72bb9b2-6ce9-5fe8-83fc-b1e78432c408)) (instances (project "RC-Sound-SD-ESP32-S3" (path "/512fb11d-855d-546d-8fc8-b371498939df" (reference "R6") (unit 1)))))
-  (wire (pts (xy 266.7 120.65) (xy 264.16 120.65)) (stroke (width 0) (type default)) (uuid 48d4f00b-849d-5f6c-944f-47f3c60d5c50))
-  (label "UC_TX" (at 264.16 120.65 180) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right)) (uuid 8d85e88b-df5d-5ffe-b03f-2a8bf54eb06b))
-  (wire (pts (xy 274.32 120.65) (xy 276.86 120.65)) (stroke (width 0) (type default)) (uuid da7f92ac-7219-58ac-b8c4-1614e124a07c))
-  (label "PC_TX" (at 276.86 120.65 0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left)) (uuid d7a70054-650a-5bdd-a5e1-ad05a75240d0))
-  (symbol (lib_id "RC-Sound-SD:Conn_UART_A") (at 345.44 69.85 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 101a7c6a-853f-5904-aaf4-fa8b42c5c662) (property "Reference" "CN1" (at 345.44 62.23 0) (effects (font (size 1.27 1.27)))) (property "Value" "Port A (Eingang)" (at 345.44 78 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "Connector_JST:JST_PH_S4B-PH-K_1x04_P2.00mm_Horizontal" (at 345.44 69.85 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "" (at 345.44 69.85 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid 451b39b1-59bf-5e0d-a9a5-eb6c7e166516)) (pin "2" (uuid e7a24db8-2193-50f1-844b-ff0a08d0cd25)) (pin "3" (uuid b4fdb3fd-edde-5e98-921a-6bd1224ba91e)) (pin "4" (uuid 77016e69-e701-5467-8ac5-ea30503a6143)) (instances (project "RC-Sound-SD-ESP32-S3" (path "/512fb11d-855d-546d-8fc8-b371498939df" (reference "CN1") (unit 1)))))
-  (wire (pts (xy 335.28 66.04) (xy 330.2 66.04)) (stroke (width 0) (type default)) (uuid 8c0ea066-00cc-5b3c-b6eb-fdf0d2f7f108))
-  (symbol (lib_id "power:GND") (at 330.2 66.04 270) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid 963e9836-ddfc-52b1-a90b-581c6a5dfb24) (property "Reference" "#PWR16" (at 330.2 69.04 0) (effects (font (size 1.27 1.27)) hide)) (property "Value" "GND" (at 324.6 66.04 90) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 330.2 66.04 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "" (at 330.2 66.04 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid 53764936-44a5-5ed8-a746-98c124828609)) (instances (project "RC-Sound-SD-ESP32-S3" (path "/512fb11d-855d-546d-8fc8-b371498939df" (reference "#PWR16") (unit 1)))))
-  (wire (pts (xy 335.28 68.58) (xy 330.2 68.58)) (stroke (width 0) (type default)) (uuid aafe83cf-6a88-5db0-b773-0265347af97d))
-  (symbol (lib_id "power:+5V") (at 330.2 68.58 90) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid 2e403318-f661-5b1b-9686-1482e3782e46) (property "Reference" "#PWR17" (at 330.2 71.58 0) (effects (font (size 1.27 1.27)) hide)) (property "Value" "+5V" (at 324.6 68.58 90) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 330.2 68.58 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "" (at 330.2 68.58 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid d6451eb4-5e56-541b-9124-43639bbabb39)) (instances (project "RC-Sound-SD-ESP32-S3" (path "/512fb11d-855d-546d-8fc8-b371498939df" (reference "#PWR17") (unit 1)))))
-  (wire (pts (xy 335.28 71.12) (xy 330.2 71.12)) (stroke (width 0) (type default)) (uuid a3d7b1be-f708-5d91-83b4-54d435ae7bb8))
-  (label "PA_RX" (at 330.2 71.12 180) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right)) (uuid fcfaae44-9df2-5a6d-a4b2-454e9abb10e6))
-  (wire (pts (xy 335.28 73.66) (xy 330.2 73.66)) (stroke (width 0) (type default)) (uuid 4c7d9bce-3ab2-56e7-ac4c-c3f447c3e151))
-  (label "PA_TX" (at 330.2 73.66 180) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right)) (uuid 28b39c53-fa34-5266-9a18-a82b472010b3))
-  (symbol (lib_id "RC-Sound-SD:Conn_UART") (at 345.44 100.33 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 187e751c-6bc6-586a-9302-8b4d952b4bf6) (property "Reference" "J5" (at 345.44 92.71 0) (effects (font (size 1.27 1.27)))) (property "Value" "Port B" (at 345.44 108.48 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "Connector_JST:JST_PH_S4B-PH-K_1x04_P2.00mm_Horizontal" (at 345.44 100.33 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "" (at 345.44 100.33 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid 31228b90-5060-51f7-829a-2cc112ebf9f3)) (pin "2" (uuid 4bc46b83-d6bc-51a8-87c7-aca35acd5c9d)) (pin "3" (uuid 512f1b8a-98ba-5532-b210-2e514e4c6140)) (pin "4" (uuid 1e70d70e-0570-5d95-97eb-7cb3ebb6181a)) (instances (project "RC-Sound-SD-ESP32-S3" (path "/512fb11d-855d-546d-8fc8-b371498939df" (reference "J5") (unit 1)))))
-  (wire (pts (xy 335.28 96.52) (xy 330.2 96.52)) (stroke (width 0) (type default)) (uuid df2df8e4-cfe3-5a76-b78a-3f651d56736c))
-  (symbol (lib_id "power:GND") (at 330.2 96.52 270) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid 5cacf7f1-f0f2-522c-aed0-170533df0333) (property "Reference" "#PWR18" (at 330.2 99.52 0) (effects (font (size 1.27 1.27)) hide)) (property "Value" "GND" (at 324.6 96.52 90) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 330.2 96.52 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "" (at 330.2 96.52 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid daa51481-59dc-54f6-a731-ad3657b81d82)) (instances (project "RC-Sound-SD-ESP32-S3" (path "/512fb11d-855d-546d-8fc8-b371498939df" (reference "#PWR18") (unit 1)))))
-  (wire (pts (xy 335.28 99.06) (xy 330.2 99.06)) (stroke (width 0) (type default)) (uuid ce8295ad-33b2-5f1d-a9e7-3aaeadd3509b))
-  (symbol (lib_id "power:+5V") (at 330.2 99.06 90) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid 26b97167-f470-5867-af39-86b3eb85e730) (property "Reference" "#PWR19" (at 330.2 102.06 0) (effects (font (size 1.27 1.27)) hide)) (property "Value" "+5V" (at 324.6 99.06 90) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 330.2 99.06 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "" (at 330.2 99.06 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid 75103fe3-25b5-55fd-8b27-e2038416162f)) (instances (project "RC-Sound-SD-ESP32-S3" (path "/512fb11d-855d-546d-8fc8-b371498939df" (reference "#PWR19") (unit 1)))))
-  (wire (pts (xy 335.28 101.6) (xy 330.2 101.6)) (stroke (width 0) (type default)) (uuid df97b456-07a5-5819-9484-ca29cdb95dde))
-  (label "PB_TX" (at 330.2 101.6 180) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right)) (uuid fa218805-3cc0-5cd3-b0a2-d788b496767f))
-  (wire (pts (xy 335.28 104.14) (xy 330.2 104.14)) (stroke (width 0) (type default)) (uuid 7885e2d4-4218-5207-87b1-0d80fe73c6d0))
-  (label "PB_RX" (at 330.2 104.14 180) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right)) (uuid 7f0fadc0-461b-53c4-9501-e82c8c0db48b))
-  (symbol (lib_id "RC-Sound-SD:Conn_UART") (at 345.44 129.54 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid d62835f5-edae-52ea-ac2d-f70d279d757d) (property "Reference" "J6" (at 345.44 121.92 0) (effects (font (size 1.27 1.27)))) (property "Value" "Port C" (at 345.44 137.69 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "Connector_JST:JST_PH_S4B-PH-K_1x04_P2.00mm_Horizontal" (at 345.44 129.54 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "" (at 345.44 129.54 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid bc0f6cae-b084-5c27-b6b8-723abfd505b5)) (pin "2" (uuid f72c9e88-5cc6-5aec-a5b9-d78a0f2ba74f)) (pin "3" (uuid 30624413-8e14-5c39-a730-dcc13c73b2cb)) (pin "4" (uuid 160551e5-6281-5a07-a1b6-7900dc15194c)) (instances (project "RC-Sound-SD-ESP32-S3" (path "/512fb11d-855d-546d-8fc8-b371498939df" (reference "J6") (unit 1)))))
-  (wire (pts (xy 335.28 125.73) (xy 330.2 125.73)) (stroke (width 0) (type default)) (uuid 4862dcba-d3a0-5918-8b53-ba8c518de436))
-  (symbol (lib_id "power:GND") (at 330.2 125.73 270) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid 3a522452-8480-5e26-b05f-c56425c6fd7c) (property "Reference" "#PWR20" (at 330.2 128.73 0) (effects (font (size 1.27 1.27)) hide)) (property "Value" "GND" (at 324.6 125.73 90) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 330.2 125.73 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "" (at 330.2 125.73 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid f162d3c8-33a0-5fe9-bb5f-b2733cce216d)) (instances (project "RC-Sound-SD-ESP32-S3" (path "/512fb11d-855d-546d-8fc8-b371498939df" (reference "#PWR20") (unit 1)))))
-  (wire (pts (xy 335.28 128.27) (xy 330.2 128.27)) (stroke (width 0) (type default)) (uuid 31ee20b9-4f6b-5228-8b7f-0b0b1fed88c6))
-  (symbol (lib_id "power:+5V") (at 330.2 128.27 90) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid 72a6f9c2-4624-528d-9b5b-eba5042f6dbc) (property "Reference" "#PWR21" (at 330.2 131.27 0) (effects (font (size 1.27 1.27)) hide)) (property "Value" "+5V" (at 324.6 128.27 90) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 330.2 128.27 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "" (at 330.2 128.27 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid a060f290-8e89-5a40-b06a-8d5324ed7798)) (instances (project "RC-Sound-SD-ESP32-S3" (path "/512fb11d-855d-546d-8fc8-b371498939df" (reference "#PWR21") (unit 1)))))
-  (wire (pts (xy 335.28 130.81) (xy 330.2 130.81)) (stroke (width 0) (type default)) (uuid baf0d6eb-8f5b-54f3-9a65-90b91d17c404))
-  (label "PC_TX" (at 330.2 130.81 180) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right)) (uuid 156c5e8a-cd30-58f8-b375-e47c03b07ede))
-  (wire (pts (xy 335.28 133.35) (xy 330.2 133.35)) (stroke (width 0) (type default)) (uuid 11d69418-b221-5037-b93f-d68701901854))
-  (label "PC_RX" (at 330.2 133.35 180) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right)) (uuid d3cf0208-f707-5618-80ab-271b3eed334d))
-  (symbol (lib_id "RC-Sound-SD:Mod_microSD") (at 345.44 175.26 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 221fbd46-88b0-50c0-821e-4e5b31062a9a) (property "Reference" "J9" (at 345.44 165.1 0) (effects (font (size 1.27 1.27)))) (property "Value" "microSD" (at 345.44 185.95 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "RC-Sound-SD:Mod_microSD_SPI_THT" (at 345.44 175.26 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "" (at 345.44 175.26 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid 04c68e01-f002-5916-bcdb-ff48fd28d011)) (pin "2" (uuid 1fb904f6-157c-5ef8-bb9c-5c5d3ded7f73)) (pin "3" (uuid 850ddddd-8e61-53e7-88f5-c06035803252)) (pin "4" (uuid a61c597b-23d0-57ae-93d4-a3ceb501bad8)) (pin "5" (uuid d2c70349-a06f-5baf-b8b9-2eefe0c7aac9)) (pin "6" (uuid 572d74ac-ebab-5a74-94ea-3ed1c0a7401d)) (instances (project "RC-Sound-SD-ESP32-S3" (path "/512fb11d-855d-546d-8fc8-b371498939df" (reference "J9") (unit 1)))))
-  (wire (pts (xy 332.74 168.91) (xy 327.66 168.91)) (stroke (width 0) (type default)) (uuid 9c00ecd3-2b62-5dfe-a10a-cedf0de19622))
-  (symbol (lib_id "power:+3V3") (at 327.66 168.91 90) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid 6fd6e1c1-8115-5021-81a0-a7a851721903) (property "Reference" "#PWR22" (at 327.66 171.91 0) (effects (font (size 1.27 1.27)) hide)) (property "Value" "+3V3" (at 322.06 168.91 90) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 327.66 168.91 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "" (at 327.66 168.91 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid 19b2cdd3-0ba9-522a-88ed-f8dbfc26d72f)) (instances (project "RC-Sound-SD-ESP32-S3" (path "/512fb11d-855d-546d-8fc8-b371498939df" (reference "#PWR22") (unit 1)))))
-  (wire (pts (xy 332.74 171.45) (xy 327.66 171.45)) (stroke (width 0) (type default)) (uuid 194d9481-3dc5-5fd7-b4d5-ecc08e8db84e))
-  (label "SD_CS" (at 327.66 171.45 180) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right)) (uuid 0ddf8550-7cd2-545e-ad05-5f381812c6ea))
-  (wire (pts (xy 332.74 173.99) (xy 327.66 173.99)) (stroke (width 0) (type default)) (uuid 8c2b2e0a-6ab0-5bd9-8c25-66bb83525121))
-  (label "SD_MOSI" (at 327.66 173.99 180) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right)) (uuid 209f02c4-f4ae-5050-b1ea-a1023e52731b))
-  (wire (pts (xy 332.74 176.53) (xy 327.66 176.53)) (stroke (width 0) (type default)) (uuid 07b5c388-580c-5cb2-9fb5-98e9efafb1d5))
-  (label "SD_SCK" (at 327.66 176.53 180) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right)) (uuid 9c1252de-c716-5ba7-a5f5-ac86d470f6e6))
-  (wire (pts (xy 332.74 179.07) (xy 327.66 179.07)) (stroke (width 0) (type default)) (uuid 6f71ebbc-b444-5dc0-9be4-32045d9651ae))
-  (label "SD_MISO" (at 327.66 179.07 180) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right)) (uuid b61727c3-9b89-520c-9709-15a43ffc17c6))
-  (wire (pts (xy 332.74 181.61) (xy 327.66 181.61)) (stroke (width 0) (type default)) (uuid 544d3512-0641-5611-ac81-15cfa34ac1f5))
-  (symbol (lib_id "power:GND") (at 327.66 181.61 270) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid 22ed72d9-e541-5037-99e4-1ae1cfad2dc2) (property "Reference" "#PWR23" (at 327.66 184.61 0) (effects (font (size 1.27 1.27)) hide)) (property "Value" "GND" (at 322.06 181.61 90) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 327.66 181.61 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "" (at 327.66 181.61 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid 8bbb20cc-d01d-50fe-95e8-550dd4585508)) (instances (project "RC-Sound-SD-ESP32-S3" (path "/512fb11d-855d-546d-8fc8-b371498939df" (reference "#PWR23") (unit 1)))))
-  (symbol (lib_id "power:PWR_FLAG") (at 299.72 219.71 0) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid 8e30319c-7181-5da7-b5ba-bf5a203fc1cf) (property "Reference" "#FLG01" (at 299.72 221.71 0) (effects (font (size 1.27 1.27)) hide)) (property "Value" "PWR_FLAG" (at 299.72 215.91 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 299.72 219.71 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "" (at 299.72 219.71 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid 565f710c-dc8b-5481-bc48-ef572834cfdf)) (instances (project "RC-Sound-SD-ESP32-S3" (path "/512fb11d-855d-546d-8fc8-b371498939df" (reference "#FLG01") (unit 1)))))
-  (symbol (lib_id "power:+5V") (at 299.72 219.71 0) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid bfdacd22-7bb3-5c17-8f5b-42f988961ec1) (property "Reference" "#PWR24" (at 299.72 222.71 0) (effects (font (size 1.27 1.27)) hide)) (property "Value" "+5V" (at 299.72 216.11 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 299.72 219.71 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "" (at 299.72 219.71 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid 71c86cc5-0ca4-5bcc-9168-35a4b698129e)) (instances (project "RC-Sound-SD-ESP32-S3" (path "/512fb11d-855d-546d-8fc8-b371498939df" (reference "#PWR24") (unit 1)))))
-  (symbol (lib_id "power:PWR_FLAG") (at 314.96 219.71 0) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid eb939f01-716f-519b-91b3-fc288b1cb11c) (property "Reference" "#FLG02" (at 314.96 221.71 0) (effects (font (size 1.27 1.27)) hide)) (property "Value" "PWR_FLAG" (at 314.96 215.91 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 314.96 219.71 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "" (at 314.96 219.71 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid ffce1c73-c479-534a-aa79-6dfe751b9705)) (instances (project "RC-Sound-SD-ESP32-S3" (path "/512fb11d-855d-546d-8fc8-b371498939df" (reference "#FLG02") (unit 1)))))
-  (symbol (lib_id "power:GND") (at 314.96 219.71 0) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid 304f98a4-af65-52f1-89bd-20e92cc4756d) (property "Reference" "#PWR25" (at 314.96 222.71 0) (effects (font (size 1.27 1.27)) hide)) (property "Value" "GND" (at 314.96 223.51 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 314.96 219.71 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "" (at 314.96 219.71 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid b6d897d0-5b51-59dc-8910-9df28eb3ef43)) (instances (project "RC-Sound-SD-ESP32-S3" (path "/512fb11d-855d-546d-8fc8-b371498939df" (reference "#PWR25") (unit 1)))))
-  (symbol (lib_id "power:PWR_FLAG") (at 30.48 190.5 0) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid 1ca5efb8-4b8c-5e17-8316-29eeec39034a) (property "Reference" "#FLG03" (at 30.48 192.5 0) (effects (font (size 1.27 1.27)) hide)) (property "Value" "PWR_FLAG" (at 30.48 186.7 0) (effects (font (size 1.27 1.27)))) (property "Footprint" "" (at 30.48 190.5 0) (effects (font (size 1.27 1.27)) hide)) (property "Datasheet" "" (at 30.48 190.5 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid 42a4342d-9022-59b4-829a-febb5944d5c6)) (instances (project "RC-Sound-SD-ESP32-S3" (path "/512fb11d-855d-546d-8fc8-b371498939df" (reference "#FLG03") (unit 1)))))
-  (label "VLOAD" (at 30.48 190.5 0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left)) (uuid c57ca54a-fa42-53f9-8c63-3748bde10f91))
-  (text "Hinweise (Entwurf v0.1, PiperPilot):" (at 25 235 0) (effects (font (size 1.6 1.6)) (justify left top)) (uuid e8528648-e2a9-50b3-92be-98e552d96910))
-  (text "- ESP32-S3-Zero wird aus +5V von Port A (CN1, Empfaenger/BEC) versorgt. USB und BEC nicht gleichzeitig ohne Pruefung anschliessen." (at 25 240 0) (effects (font (size 1.27 1.27)) (justify left top)) (uuid f9ccfb36-5bed-5a84-b324-45f6b0349b32))
-  (text "- R1-R6 100 Ohm THT schuetzen die ESP-Pins bei Fehlsteckung. S.Port: 1N4148 + 10k nach GND im Kabel (siehe README)." (at 25 244 0) (effects (font (size 1.27 1.27)) (justify left top)) (uuid 4b673ff5-18f7-5b23-8d59-6f871f82d2d3))
-  (text "- Jeder Port ist per Lua/WebUI als CRSF, S.Port oder GPS waehlbar. Pinbelegung der Stecker wie beim Multiswitch-Sound." (at 25 248 0) (effects (font (size 1.27 1.27)) (justify left top)) (uuid fbde77bd-c13c-541a-8829-9f49d578dcf5))
-  (text "- PCM5102A: Loetbruecken 1=L 2=L 3=H 4=L, SCK fest auf GND, nur Ausgang L (mono) geht an den Verstaerker." (at 25 252 0) (effects (font (size 1.27 1.27)) (justify left top)) (uuid d2ebdd0c-f892-5b0c-b61c-1a6f4a05275b))
-  (text "- TPA3118 (HW-327) braucht mind. 8 V: VLOAD 3S 9-12,6 V an CN2, Sicherung im Kabel. MUTE-Pads offen lassen." (at 25 256 0) (effects (font (size 1.27 1.27)) (justify left top)) (uuid fee88034-16c7-5d66-b1ac-c42b819714eb))
-  (text "- microSD-Modul muss ein 3,3-V-Typ sein (ohne 5-V-Regler), VCC an 3V3 des ESP." (at 25 260 0) (effects (font (size 1.27 1.27)) (justify left top)) (uuid 301f783a-9e83-5ed5-b81f-ea5ad70536e6))
-  (text "- GND-Sternpunkt an CN2: Verstaerkerstrom nicht ueber die Masse des ESP fuehren. IO1 und IO9 frei (Reserve)." (at 25 264 0) (effects (font (size 1.27 1.27)) (justify left top)) (uuid cdb983c9-5a31-5477-81f5-0a357b5de794))
-  (text "- LED (WS2812 IO21) und BOOT-Taste (IO0) sitzen auf dem ESP32-S3-Zero." (at 25 268 0) (effects (font (size 1.27 1.27)) (justify left top)) (uuid 44043fd2-4ced-53c6-ad37-703e954fe64b))
-  (text "Port-Schutz" (at 261.62 58.42 0) (effects (font (size 1.6 1.6)) (justify left top)) (uuid 7622b753-8266-5c74-980f-b67e06bde828))
-  (text "Audio" (at 59.69 49.53 0) (effects (font (size 1.6 1.6)) (justify left top)) (uuid 9f4f2a2a-1f46-53b7-be26-b8765633db72))
-  (text "Versorgung Verstaerker" (at 30.48 180.34 0) (effects (font (size 1.6 1.6)) (justify left top)) (uuid 0985be71-c9d3-50e4-aa2f-92c874e3c015))
-  (sheet_instances (path "/" (page "1")))
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "512fb11d-855d-546d-8fc8-b371498939df")
+	(paper "A3")
+	(title_block
+		(title "RC-Sound-SD-ESP32-S3 (ESP32-S3-Zero, PCM5102A, TPA3118, microSD)")
+		(date "2026-12-10")
+		(rev "v0.1")
+		(company "PiperPilot")
+		(comment 1 "Entwurf - vor Layout/Bestellung pruefen, ERC in KiCad ausfuehren")
+		(comment 2 "I2S: DOUT IO2, BCLK IO3, LRCK IO4 / SD: CS IO10, MOSI IO11, SCK IO12, MISO IO13")
+		(comment 3 "Port A RX44/TX43, Port B RX7/TX8, Port C RX5/TX6")
+	)
+	(lib_symbols
+		(symbol "RC-Sound-SD:CP_H"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "C"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "CP_H"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Elko, Pin 1 = Plus"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "CP_H_0_1"
+				(polyline
+					(pts
+						(xy -2.286 1.016) (xy -1.27 1.016)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.778 1.524) (xy -1.778 0.508)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 2.032) (xy -0.508 -2.032)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 2.032) (xy 0.508 -2.032)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "CP_H_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 3.302)
+					(name "+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 3.302)
+					(name "-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "RC-Sound-SD:Conn_Speaker"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "CN"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_Speaker"
+				(at 0 -5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Connector_JST:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Lautsprecher 4-8 Ohm, JST PH 2"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Conn_Speaker_0_1"
+				(rectangle
+					(start -5.08 3.81)
+					(end 5.08 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "Conn_Speaker_1_1"
+				(pin passive line
+					(at -10.16 1.27 0)
+					(length 5.08)
+					(name "SPK+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 -1.27 0)
+					(length 5.08)
+					(name "SPK-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "RC-Sound-SD:Conn_UART"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0 7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_UART"
+				(at 0 -7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Connector_JST:JST_PH_S4B-PH-K_1x04_P2.00mm_Horizontal"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "UART-Port B/C, JST PH 4"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Conn_UART_0_1"
+				(rectangle
+					(start -5.08 6.35)
+					(end 5.08 -6.35)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "Conn_UART_1_1"
+				(pin passive line
+					(at -10.16 3.81 0)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 1.27 0)
+					(length 5.08)
+					(name "+5V"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 -1.27 0)
+					(length 5.08)
+					(name "TX"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 -3.81 0)
+					(length 5.08)
+					(name "RX"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "RC-Sound-SD:Conn_UART_A"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "CN"
+				(at 0 7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_UART_A"
+				(at 0 -7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Connector_JST:JST_PH_S4B-PH-K_1x04_P2.00mm_Horizontal"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "UART-Port A (Eingang, Empfaenger), JST PH 4"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Conn_UART_A_0_1"
+				(rectangle
+					(start -5.08 6.35)
+					(end 5.08 -6.35)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "Conn_UART_A_1_1"
+				(pin passive line
+					(at -10.16 3.81 0)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 1.27 0)
+					(length 5.08)
+					(name "+5V"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 -1.27 0)
+					(length 5.08)
+					(name "RX"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 -3.81 0)
+					(length 5.08)
+					(name "TX"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "RC-Sound-SD:Conn_VLOAD"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "CN"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_VLOAD"
+				(at 0 -5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Connector_JST:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Versorgung Verstaerker 8-12 V (3S), JST PH 2"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Conn_VLOAD_0_1"
+				(rectangle
+					(start -5.08 3.81)
+					(end 5.08 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "Conn_VLOAD_1_1"
+				(pin passive line
+					(at 10.16 1.27 180)
+					(length 5.08)
+					(name "V+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 -1.27 180)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "RC-Sound-SD:D_TVS_H"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D_TVS_H"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Diode_THT:D_DO-15_P12.70mm_Horizontal"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "TVS-Diode unidirektional, Pin 1 = Kathode"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "D_TVS_H_0_1"
+				(polyline
+					(pts
+						(xy -1.27 1.27) (xy -1.778 1.778)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 1.27) (xy -1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy -0.762 -1.778)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_TVS_H_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "RC-Sound-SD:ESP32-S3-Zero"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at 0 13.97 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "ESP32-S3-Zero"
+				(at 0 -13.97 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "RC-Sound-SD:ESP32-S3-Zero_THT"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Waveshare ESP32-S3-Zero, 2x9 Header, Pad 1-9 links von oben, 10-18 rechts von oben, USB oben"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "ESP32-S3-Zero_0_1"
+				(rectangle
+					(start -10.16 12.7)
+					(end 10.16 -12.7)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "ESP32-S3-Zero_1_1"
+				(pin power_in line
+					(at -15.24 10.16 0)
+					(length 5.08)
+					(name "5V"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -15.24 7.62 0)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at -15.24 5.08 0)
+					(length 5.08)
+					(name "3V3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -15.24 2.54 0)
+					(length 5.08)
+					(name "IO1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -15.24 0 0)
+					(length 5.08)
+					(name "IO2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -15.24 -2.54 0)
+					(length 5.08)
+					(name "IO3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -15.24 -5.08 0)
+					(length 5.08)
+					(name "IO4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -15.24 -7.62 0)
+					(length 5.08)
+					(name "IO5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -15.24 -10.16 0)
+					(length 5.08)
+					(name "IO6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 10.16 180)
+					(length 5.08)
+					(name "TX/IO43"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 7.62 180)
+					(length 5.08)
+					(name "RX/IO44"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 5.08 180)
+					(length 5.08)
+					(name "IO13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 2.54 180)
+					(length 5.08)
+					(name "IO12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 0 180)
+					(length 5.08)
+					(name "IO11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 -2.54 180)
+					(length 5.08)
+					(name "IO10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 -5.08 180)
+					(length 5.08)
+					(name "IO9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 -7.62 180)
+					(length 5.08)
+					(name "IO8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 -10.16 180)
+					(length 5.08)
+					(name "IO7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "RC-Sound-SD:Mod_PCM5102A"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0 10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Mod_PCM5102A"
+				(at 0 -10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "RC-Sound-SD:Mod_PCM5102A_GY_THT"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "PCM5102A-DAC-Modul (GY), flach eingeloetet"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Mod_PCM5102A_0_1"
+				(rectangle
+					(start -7.62 8.89)
+					(end 7.62 -8.89)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "Mod_PCM5102A_1_1"
+				(pin power_in line
+					(at -12.7 6.35 0)
+					(length 5.08)
+					(name "VIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -12.7 3.81 0)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -12.7 1.27 0)
+					(length 5.08)
+					(name "LCK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -12.7 -1.27 0)
+					(length 5.08)
+					(name "DIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -12.7 -3.81 0)
+					(length 5.08)
+					(name "BCK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -12.7 -6.35 0)
+					(length 5.08)
+					(name "SCK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 12.7 6.35 180)
+					(length 5.08)
+					(name "L"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 12.7 3.81 180)
+					(length 5.08)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 12.7 1.27 180)
+					(length 5.08)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 12.7 -1.27 180)
+					(length 5.08)
+					(name "R"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "RC-Sound-SD:Mod_TPA3118"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0 7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Mod_TPA3118"
+				(at 0 -7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "RC-Sound-SD:Mod_TPA3118_HW327_THT"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "TPA3118 Mono-Verstaerkermodul HW-327, 8-24 V, MUTE offen"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Mod_TPA3118_0_1"
+				(rectangle
+					(start -7.62 6.35)
+					(end 7.62 -6.35)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "Mod_TPA3118_1_1"
+				(pin input line
+					(at -12.7 3.81 0)
+					(length 5.08)
+					(name "IN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -12.7 1.27 0)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -12.7 -1.27 0)
+					(length 5.08)
+					(name "PWR+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -12.7 -3.81 0)
+					(length 5.08)
+					(name "PWR-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 12.7 3.81 180)
+					(length 5.08)
+					(name "OUT+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 12.7 1.27 180)
+					(length 5.08)
+					(name "OUT-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "RC-Sound-SD:Mod_microSD"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0 10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Mod_microSD"
+				(at 0 -10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "RC-Sound-SD:Mod_microSD_SPI_THT"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "microSD-Modul SPI 6-polig, 3,3-V-Typ ohne Regler"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Mod_microSD_0_1"
+				(rectangle
+					(start -7.62 8.89)
+					(end 7.62 -8.89)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "Mod_microSD_1_1"
+				(pin power_in line
+					(at -12.7 6.35 0)
+					(length 5.08)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -12.7 3.81 0)
+					(length 5.08)
+					(name "CS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -12.7 1.27 0)
+					(length 5.08)
+					(name "MOSI"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -12.7 -1.27 0)
+					(length 5.08)
+					(name "SCK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -12.7 -3.81 0)
+					(length 5.08)
+					(name "MISO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -12.7 -6.35 0)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "RC-Sound-SD:R_H"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R_H"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Widerstand THT"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "R_H_0_1"
+				(rectangle
+					(start -2.54 1.016)
+					(end 2.54 -1.016)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_H_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:+3V3"
+			(power)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "+3V3"
+				(at 0 3.556 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "+3V3_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+3V3_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(hide yes)
+					(name "+3V3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:+5V"
+			(power)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "+5V"
+				(at 0 3.556 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "+5V_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+5V_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(hide yes)
+					(name "+5V"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:GND"
+			(power)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:PWR_FLAG"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name "pwr"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "Versorgung Verstaerker"
+		(exclude_from_sim no)
+		(at 30.48 180.34 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left top)
+		)
+		(uuid "0985be71-c9d3-50e4-aa2f-92c874e3c015")
+	)
+	(text "- microSD-Modul muss ein 3,3-V-Typ sein (ohne 5-V-Regler), VCC an 3V3 des ESP."
+		(exclude_from_sim no)
+		(at 25 260 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "301f783a-9e83-5ed5-b81f-ea5ad70536e6")
+	)
+	(text "- LED (WS2812 IO21) und BOOT-Taste (IO0) sitzen auf dem ESP32-S3-Zero."
+		(exclude_from_sim no)
+		(at 25 268 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "44043fd2-4ced-53c6-ad37-703e954fe64b")
+	)
+	(text "- R1-R6 100 Ohm THT schuetzen die ESP-Pins bei Fehlsteckung. S.Port: 1N4148 + 10k nach GND im Kabel (siehe README)."
+		(exclude_from_sim no)
+		(at 25 244 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "4b673ff5-18f7-5b23-8d59-6f871f82d2d3")
+	)
+	(text "Port-Schutz"
+		(exclude_from_sim no)
+		(at 261.62 58.42 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left top)
+		)
+		(uuid "7622b753-8266-5c74-980f-b67e06bde828")
+	)
+	(text "Audio"
+		(exclude_from_sim no)
+		(at 59.69 49.53 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left top)
+		)
+		(uuid "9f4f2a2a-1f46-53b7-be26-b8765633db72")
+	)
+	(text "- GND-Sternpunkt an CN2: Verstaerkerstrom nicht ueber die Masse des ESP fuehren. IO1 und IO9 frei (Reserve)."
+		(exclude_from_sim no)
+		(at 25 264 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "cdb983c9-5a31-5477-81f5-0a357b5de794")
+	)
+	(text "- PCM5102A: Loetbruecken 1=L 2=L 3=H 4=L, SCK fest auf GND, nur Ausgang L (mono) geht an den Verstaerker."
+		(exclude_from_sim no)
+		(at 25 252 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "d2ebdd0c-f892-5b0c-b61c-1a6f4a05275b")
+	)
+	(text "Hinweise (Entwurf v0.1, PiperPilot):"
+		(exclude_from_sim no)
+		(at 25 235 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left top)
+		)
+		(uuid "e8528648-e2a9-50b3-92be-98e552d96910")
+	)
+	(text "- ESP32-S3-Zero wird aus +5V von Port A (CN1, Empfaenger/BEC) versorgt. USB und BEC nicht gleichzeitig ohne Pruefung anschliessen."
+		(exclude_from_sim no)
+		(at 25 240 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "f9ccfb36-5bed-5a84-b324-45f6b0349b32")
+	)
+	(text "- Jeder Port ist per Lua/WebUI als CRSF, S.Port oder GPS waehlbar. Pinbelegung der Stecker wie beim Multiswitch-Sound."
+		(exclude_from_sim no)
+		(at 25 248 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "fbde77bd-c13c-541a-8829-9f49d578dcf5")
+	)
+	(text "- TPA3118 (HW-327) braucht mind. 8 V: VLOAD 3S 9-12,6 V an CN2, Sicherung im Kabel. MUTE-Pads offen lassen."
+		(exclude_from_sim no)
+		(at 25 256 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "fee88034-16c7-5d66-b1ac-c42b819714eb")
+	)
+	(no_connect
+		(at 92.71 71.12)
+		(uuid "33370632-c279-59fb-a455-938864d12213")
+	)
+	(no_connect
+		(at 175.26 107.95)
+		(uuid "4e2d3fcb-0dd6-5ee3-9997-dc21d5ddd16d")
+	)
+	(no_connect
+		(at 205.74 115.57)
+		(uuid "a4095904-7bbd-5d26-a299-f28ef90424ae")
+	)
+	(wire
+		(pts
+			(xy 274.32 100.33) (xy 276.86 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "019df901-fb8a-5a40-8287-ea2dd7d6750f")
+	)
+	(wire
+		(pts
+			(xy 91.44 195.58) (xy 86.36 195.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "03874e35-1a68-5222-836f-e01309674c15")
+	)
+	(wire
+		(pts
+			(xy 205.74 110.49) (xy 210.82 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0704fa22-e897-54b5-9d44-89c9c40e11b2")
+	)
+	(wire
+		(pts
+			(xy 332.74 176.53) (xy 327.66 176.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "07b5c388-580c-5cb2-9fb5-98e9efafb1d5")
+	)
+	(wire
+		(pts
+			(xy 67.31 66.04) (xy 62.23 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08705695-6a1e-5d36-a3d3-e641bd0f260b")
+	)
+	(wire
+		(pts
+			(xy 69.85 153.67) (xy 64.77 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08cdd580-8ec0-59dc-98fe-13c9232c3995")
+	)
+	(wire
+		(pts
+			(xy 186.69 165.1) (xy 181.61 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0dc174a7-60e4-5c0a-9ad3-ab99ca34bc20")
+	)
+	(wire
+		(pts
+			(xy 175.26 102.87) (xy 170.18 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "11aad4f4-ea65-5bbd-87a1-15b9a337a90f")
+	)
+	(wire
+		(pts
+			(xy 335.28 133.35) (xy 330.2 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "11d69418-b221-5037-b93f-d68701901854")
+	)
+	(wire
+		(pts
+			(xy 266.7 69.85) (xy 264.16 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "16024d0f-bb7b-5d5f-ba49-e82d3679bcff")
+	)
+	(wire
+		(pts
+			(xy 59.69 198.12) (xy 64.77 198.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1846f1a1-a248-5516-9988-efbe5570aa10")
+	)
+	(wire
+		(pts
+			(xy 332.74 171.45) (xy 327.66 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "194d9481-3dc5-5fd7-b4d5-ecc08e8db84e")
+	)
+	(wire
+		(pts
+			(xy 67.31 120.65) (xy 62.23 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1bc1888e-f107-5101-9f9a-dfc55ac66278")
+	)
+	(wire
+		(pts
+			(xy 175.26 105.41) (xy 170.18 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "28a4f156-5e52-58db-9943-8058ad18dc38")
+	)
+	(wire
+		(pts
+			(xy 99.06 209.55) (xy 104.14 209.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29f7fc02-6a98-5cb2-97fc-925701161d41")
+	)
+	(wire
+		(pts
+			(xy 175.26 115.57) (xy 170.18 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3045b483-9028-5a36-af5d-f3490e1fceb5")
+	)
+	(wire
+		(pts
+			(xy 335.28 128.27) (xy 330.2 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "31ee20b9-4f6b-5228-8b7f-0b0b1fed88c6")
+	)
+	(wire
+		(pts
+			(xy 91.44 209.55) (xy 86.36 209.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33152625-aae5-514d-8ff1-496ef34bb047")
+	)
+	(wire
+		(pts
+			(xy 266.7 90.17) (xy 264.16 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "34319ed2-61f6-582e-921a-d679cecc9418")
+	)
+	(wire
+		(pts
+			(xy 67.31 63.5) (xy 62.23 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "38115f81-ef63-5525-9d8c-c39120f4d489")
+	)
+	(wire
+		(pts
+			(xy 67.31 68.58) (xy 62.23 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "38afc68a-cada-5f5d-bde2-823f35fd1c80")
+	)
+	(wire
+		(pts
+			(xy 335.28 125.73) (xy 330.2 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4862dcba-d3a0-5918-8b53-ba8c518de436")
+	)
+	(wire
+		(pts
+			(xy 266.7 120.65) (xy 264.16 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "48d4f00b-849d-5f6c-944f-47f3c60d5c50")
+	)
+	(wire
+		(pts
+			(xy 274.32 80.01) (xy 276.86 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ae2a3d4-bdee-5c2a-9ee0-997325f630a0")
+	)
+	(wire
+		(pts
+			(xy 69.85 156.21) (xy 64.77 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c72b524-5858-5880-b197-40ff98e59e46")
+	)
+	(wire
+		(pts
+			(xy 335.28 73.66) (xy 330.2 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c7d9bce-3ab2-56e7-ac4c-c3f447c3e151")
+	)
+	(wire
+		(pts
+			(xy 332.74 181.61) (xy 327.66 181.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "544d3512-0641-5611-ac81-15cfa34ac1f5")
+	)
+	(wire
+		(pts
+			(xy 59.69 200.66) (xy 64.77 200.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "57b11771-8587-5e05-8d51-3f5f41ad144e")
+	)
+	(wire
+		(pts
+			(xy 274.32 90.17) (xy 276.86 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5959185d-cc8d-5f1d-b8c3-252ed7316271")
+	)
+	(wire
+		(pts
+			(xy 205.74 107.95) (xy 210.82 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6303502b-1131-55d2-8a62-0c47768c2b4c")
+	)
+	(wire
+		(pts
+			(xy 266.7 100.33) (xy 264.16 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6563283f-e030-5713-b192-128b141861fb")
+	)
+	(wire
+		(pts
+			(xy 266.7 110.49) (xy 264.16 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "67d2aea8-ad06-5cc0-bf19-45cd13f4f487")
+	)
+	(wire
+		(pts
+			(xy 332.74 179.07) (xy 327.66 179.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f71ebbc-b444-5dc0-9be4-32045d9651ae")
+	)
+	(wire
+		(pts
+			(xy 175.26 120.65) (xy 170.18 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "73c0dacb-a816-5e0d-9288-c12a5539cece")
+	)
+	(wire
+		(pts
+			(xy 67.31 73.66) (xy 62.23 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "767556f3-5a0d-572d-a69f-3171365231e7")
+	)
+	(wire
+		(pts
+			(xy 335.28 104.14) (xy 330.2 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7885e2d4-4218-5207-87b1-0d80fe73c6d0")
+	)
+	(wire
+		(pts
+			(xy 274.32 110.49) (xy 276.86 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "78b939eb-e8e1-5773-8dbf-c945e0391482")
+	)
+	(wire
+		(pts
+			(xy 205.74 105.41) (xy 210.82 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8225901d-4148-5077-9ba6-1b2e956caf43")
+	)
+	(wire
+		(pts
+			(xy 67.31 115.57) (xy 62.23 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "82f57ef7-ca13-5756-8b01-03b7992d3a71")
+	)
+	(wire
+		(pts
+			(xy 92.71 63.5) (xy 97.79 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "83579c2e-aaa6-505a-bb90-99f48a429beb")
+	)
+	(wire
+		(pts
+			(xy 335.28 66.04) (xy 330.2 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8c0ea066-00cc-5b3c-b6eb-fdf0d2f7f108")
+	)
+	(wire
+		(pts
+			(xy 332.74 173.99) (xy 327.66 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8c2b2e0a-6ab0-5bd9-8c25-66bb83525121")
+	)
+	(wire
+		(pts
+			(xy 67.31 118.11) (xy 62.23 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "92e9c533-3081-50e0-96c4-c6542c86b1db")
+	)
+	(wire
+		(pts
+			(xy 194.31 165.1) (xy 199.39 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "963860bd-cec2-5702-8733-952fadbff5ed")
+	)
+	(wire
+		(pts
+			(xy 205.74 120.65) (xy 210.82 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "97333006-ae44-5920-a305-1b64f3e6289c")
+	)
+	(wire
+		(pts
+			(xy 205.74 118.11) (xy 210.82 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "97a963fc-a329-5a8b-9a6d-35024242086f")
+	)
+	(wire
+		(pts
+			(xy 332.74 168.91) (xy 327.66 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9c00ecd3-2b62-5dfe-a10a-cedf0de19622")
+	)
+	(wire
+		(pts
+			(xy 335.28 71.12) (xy 330.2 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a3d7b1be-f708-5d91-83b4-54d435ae7bb8")
+	)
+	(wire
+		(pts
+			(xy 266.7 80.01) (xy 264.16 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a4e61e58-81a4-54da-aa15-014d0ca32532")
+	)
+	(wire
+		(pts
+			(xy 92.71 68.58) (xy 97.79 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5380c0c-a210-5295-86f4-7fbcf9d92326")
+	)
+	(wire
+		(pts
+			(xy 175.26 113.03) (xy 170.18 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a625ddab-5f66-598a-9acc-6822be04e29a")
+	)
+	(wire
+		(pts
+			(xy 335.28 68.58) (xy 330.2 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aafe83cf-6a88-5db0-b773-0265347af97d")
+	)
+	(wire
+		(pts
+			(xy 67.31 71.12) (xy 62.23 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab840b89-7ca7-5e78-9e3d-58f35c782589")
+	)
+	(wire
+		(pts
+			(xy 99.06 195.58) (xy 104.14 195.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b03d065d-39cd-57cc-ba48-0982bf637a70")
+	)
+	(wire
+		(pts
+			(xy 175.26 100.33) (xy 170.18 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b35948f2-e947-5204-89d0-17d12c4b58d0")
+	)
+	(wire
+		(pts
+			(xy 335.28 130.81) (xy 330.2 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "baf0d6eb-8f5b-54f3-9a65-90b91d17c404")
+	)
+	(wire
+		(pts
+			(xy 92.71 66.04) (xy 97.79 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb9f0181-ae34-5520-8288-dd38fa405c48")
+	)
+	(wire
+		(pts
+			(xy 205.74 102.87) (xy 210.82 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bbb721a5-4353-57ef-b812-3581017b9582")
+	)
+	(wire
+		(pts
+			(xy 205.74 113.03) (xy 210.82 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb7b6a67-5baf-5f54-8834-6f9851a0f7b1")
+	)
+	(wire
+		(pts
+			(xy 335.28 99.06) (xy 330.2 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce8295ad-33b2-5f1d-a9e7-3aaeadd3509b")
+	)
+	(wire
+		(pts
+			(xy 175.26 110.49) (xy 170.18 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d505edf8-b589-54f6-a31e-e3c25260a5d1")
+	)
+	(wire
+		(pts
+			(xy 274.32 120.65) (xy 276.86 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da7f92ac-7219-58ac-b8c4-1614e124a07c")
+	)
+	(wire
+		(pts
+			(xy 335.28 96.52) (xy 330.2 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "df2df8e4-cfe3-5a76-b78a-3f651d56736c")
+	)
+	(wire
+		(pts
+			(xy 335.28 101.6) (xy 330.2 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "df97b456-07a5-5819-9484-ca29cdb95dde")
+	)
+	(wire
+		(pts
+			(xy 67.31 76.2) (xy 62.23 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e31e6961-1c95-509f-984e-8f064e5f9119")
+	)
+	(wire
+		(pts
+			(xy 274.32 69.85) (xy 276.86 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e45a9c5a-2261-5eae-aa27-860b7c253cef")
+	)
+	(wire
+		(pts
+			(xy 67.31 123.19) (xy 62.23 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6d6acf6-def5-5f22-879f-6746f56fccf5")
+	)
+	(wire
+		(pts
+			(xy 92.71 118.11) (xy 97.79 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "edf33759-2592-5ce3-b10c-2772425660c9")
+	)
+	(wire
+		(pts
+			(xy 175.26 118.11) (xy 170.18 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f519db19-629a-59eb-8ca2-aec69959422f")
+	)
+	(wire
+		(pts
+			(xy 92.71 115.57) (xy 97.79 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa6c0407-7e13-598f-8107-0426f29b7892")
+	)
+	(wire
+		(pts
+			(xy 205.74 100.33) (xy 210.82 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fba7bf19-2d40-53ce-bc3a-42ca45ba6469")
+	)
+	(label "SD_MISO"
+		(at 210.82 105.41 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0418ae8e-4bf9-5a0f-8d1d-8ed663100ebe")
+	)
+	(label "AUDIO_MONO"
+		(at 97.79 63.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0485a297-3239-5846-881a-cdafa7b59a38")
+	)
+	(label "I2S_BCLK"
+		(at 170.18 113.03 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "067af64d-2c10-56fb-b1bf-eaf24ed16ea5")
+	)
+	(label "UC_RX"
+		(at 264.16 110.49 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0b7d523f-145a-5934-a1b9-f5309d7ff939")
+	)
+	(label "SD_CS"
+		(at 327.66 171.45 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0ddf8550-7cd2-545e-ad05-5f381812c6ea")
+	)
+	(label "PB_TX"
+		(at 276.86 100.33 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0e15a742-f3fa-59ba-80d7-d19302126a68")
+	)
+	(label "UA_RX"
+		(at 264.16 69.85 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0f4c5ad9-43f2-5dba-9dc9-bbc981fb0df3")
+	)
+	(label "AUDIO_MONO"
+		(at 62.23 115.57 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "13dcb58c-0cdc-5259-b049-fb81e7faa746")
+	)
+	(label "PC_TX"
+		(at 330.2 130.81 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "156c5e8a-cd30-58f8-b375-e47c03b07ede")
+	)
+	(label "VLOAD"
+		(at 62.23 120.65 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1e1790b0-1062-58f6-9734-e0cf79127fb9")
+	)
+	(label "SD_MOSI"
+		(at 327.66 173.99 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "209f02c4-f4ae-5050-b1ea-a1023e52731b")
+	)
+	(label "UC_TX"
+		(at 170.18 120.65 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "26bfbc32-428c-5d2a-8b15-446ff61810a3")
+	)
+	(label "PA_TX"
+		(at 330.2 73.66 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "28b39c53-fa34-5266-9a18-a82b472010b3")
+	)
+	(label "SD_MOSI"
+		(at 210.82 110.49 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2e812529-50e1-5236-9ff3-229085eb5933")
+	)
+	(label "SPK-"
+		(at 97.79 118.11 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "332327a6-cc60-547b-963f-9739be897906")
+	)
+	(label "I2S_BCLK"
+		(at 62.23 73.66 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3eda6d0e-05f2-500f-b3ef-3ed51e23d9e1")
+	)
+	(label "UC_RX"
+		(at 170.18 118.11 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "41f1b664-9ef5-570f-9950-45c134632b3c")
+	)
+	(label "I2S_DOUT"
+		(at 62.23 71.12 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "46ed17df-8ce2-5430-90e0-e3554b17ac27")
+	)
+	(label "PB_RX"
+		(at 330.2 104.14 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7f0fadc0-461b-53c4-9501-e82c8c0db48b")
+	)
+	(label "VLOAD"
+		(at 86.36 195.58 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8bea07cf-cffe-5245-b29a-f8ca45f4d385")
+	)
+	(label "UC_TX"
+		(at 264.16 120.65 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8d85e88b-df5d-5ffe-b03f-2a8bf54eb06b")
+	)
+	(label "UB_TX"
+		(at 210.82 118.11 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9248b19c-6da1-5605-8a30-182e0e63ea5c")
+	)
+	(label "PA_RX"
+		(at 276.86 69.85 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9a60feef-6cd2-5bc0-9c7b-d43ce165d375")
+	)
+	(label "SD_SCK"
+		(at 327.66 176.53 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9c1252de-c716-5ba7-a5f5-ac86d470f6e6")
+	)
+	(label "UA_RX"
+		(at 210.82 102.87 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9eab68d6-9bc8-52a7-9e71-dde902c9bc9d")
+	)
+	(label "SPK-"
+		(at 64.77 156.21 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a216332b-b1d1-5d3d-8321-51107088e4fb")
+	)
+	(label "UA_TX"
+		(at 264.16 80.01 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a605a95c-1349-5d7a-9b98-121aef6f2d4d")
+	)
+	(label "SD_MISO"
+		(at 327.66 179.07 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b61727c3-9b89-520c-9709-15a43ffc17c6")
+	)
+	(label "VLOAD"
+		(at 64.77 198.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b77011ea-2c44-5e51-bb7b-6d67a62d32d0")
+	)
+	(label "VLOAD"
+		(at 86.36 209.55 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b773c593-2989-5a66-8109-5cd7d86d5f66")
+	)
+	(label "I2S_LRCK"
+		(at 62.23 68.58 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b9d50f01-891b-5867-bd79-67b958c76cff")
+	)
+	(label "SPK+"
+		(at 97.79 115.57 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "bcbff8f5-fdf1-55c7-a00a-3d17ca4a3bf9")
+	)
+	(label "PC_RX"
+		(at 276.86 110.49 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "bd18276c-05c1-5f39-a76d-c8137f4eb823")
+	)
+	(label "PB_RX"
+		(at 276.86 90.17 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c22ac618-4dbd-5b69-bba4-163ea0307436")
+	)
+	(label "VLOAD"
+		(at 30.48 190.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c57ca54a-fa42-53f9-8c63-3748bde10f91")
+	)
+	(label "UB_RX"
+		(at 264.16 90.17 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c6218bf5-0a7f-55da-a2b9-398895c46eaa")
+	)
+	(label "SD_CS"
+		(at 210.82 113.03 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "cf235b75-4e3e-57d8-8141-aa92eb5286d8")
+	)
+	(label "PC_RX"
+		(at 330.2 133.35 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d3cf0208-f707-5618-80ab-271b3eed334d")
+	)
+	(label "UB_TX"
+		(at 264.16 100.33 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d654f4d0-609a-5099-b6b8-e3eb8c3b2941")
+	)
+	(label "PC_TX"
+		(at 276.86 120.65 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d7a70054-650a-5bdd-a5e1-ad05a75240d0")
+	)
+	(label "SD_SCK"
+		(at 210.82 107.95 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "de6cf303-5da5-50cb-ad2f-ae8851f57e95")
+	)
+	(label "UA_TX"
+		(at 210.82 100.33 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "df1a0f3d-d75e-5442-b8df-b61877e4280d")
+	)
+	(label "I2S_LRCK"
+		(at 170.18 115.57 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e278402e-a3ee-513f-9388-0b07be48a674")
+	)
+	(label "UB_RX"
+		(at 210.82 120.65 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ec411a58-e2a4-56b2-9177-a4d15b12f26e")
+	)
+	(label "SPK+"
+		(at 64.77 153.67 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "efe937aa-4fe5-55f9-8b43-c936f5fa44d1")
+	)
+	(label "PA_TX"
+		(at 276.86 80.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f341bd58-23f1-5754-a692-8b1f6efe0968")
+	)
+	(label "PB_TX"
+		(at 330.2 101.6 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "fa218805-3cc0-5cd3-b0a2-d788b496767f")
+	)
+	(label "I2S_DOUT"
+		(at 170.18 110.49 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "fbc47ff0-b8cb-5243-b4ac-b6cd2e833ecd")
+	)
+	(label "PA_RX"
+		(at 330.2 71.12 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "fcfaae44-9df2-5a6d-a4b2-454e9abb10e6")
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 181.61 165.1 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "003cc8a8-9744-555d-bbd3-4cec1bc6a3c8")
+		(property "Reference" "#PWR14"
+			(at 181.61 168.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 176.01 165.1 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 181.61 165.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 181.61 165.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 181.61 165.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "febb2f28-4408-5ee0-9000-7840a1329acf")
+		)
+		(instances
+			(project "RC-Sound-SD-ESP32-S3"
+				(path "/512fb11d-855d-546d-8fc8-b371498939df"
+					(reference "#PWR14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "RC-Sound-SD:Mod_PCM5102A")
+		(at 80.01 69.85 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "0fd5090f-7891-5ff4-98f3-c217461efa5f")
+		(property "Reference" "J2"
+			(at 80.01 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PCM5102A"
+			(at 80.01 80.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "RC-Sound-SD:Mod_PCM5102A_GY_THT"
+			(at 80.01 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 80.01 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 80.01 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "194a0b90-d6d2-5919-9cc2-11ea974da27c")
+		)
+		(pin "2"
+			(uuid "904fa094-3e8c-5577-9d03-09b8a938fedf")
+		)
+		(pin "3"
+			(uuid "cb760ff6-30fb-5019-973b-7d1ff7e8de1a")
+		)
+		(pin "4"
+			(uuid "247324be-fbbe-59e9-82f2-8da70b084ad3")
+		)
+		(pin "5"
+			(uuid "6984d4f8-a2bd-538b-9b55-554d6226bd0c")
+		)
+		(pin "6"
+			(uuid "081c41f4-c8d8-503d-8897-b800c813a17e")
+		)
+		(pin "10"
+			(uuid "aaa0c621-fd27-5152-b0be-666ae894284d")
+		)
+		(pin "7"
+			(uuid "692c86d1-f50e-59d4-aab8-fcb45e48cf61")
+		)
+		(pin "9"
+			(uuid "977bae37-26fe-5890-b3d4-dd662fddd2f2")
+		)
+		(pin "8"
+			(uuid "29fcfb9e-a5a6-51b5-b4fa-53e7914575a6")
+		)
+		(instances
+			(project "RC-Sound-SD-ESP32-S3"
+				(path "/512fb11d-855d-546d-8fc8-b371498939df"
+					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "RC-Sound-SD:Conn_UART_A")
+		(at 345.44 69.85 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "101a7c6a-853f-5904-aaf4-fa8b42c5c662")
+		(property "Reference" "CN1"
+			(at 345.44 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Port A (Eingang)"
+			(at 345.44 78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_JST:JST_PH_S4B-PH-K_1x04_P2.00mm_Horizontal"
+			(at 345.44 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 345.44 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 345.44 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "451b39b1-59bf-5e0d-a9a5-eb6c7e166516")
+		)
+		(pin "2"
+			(uuid "e7a24db8-2193-50f1-844b-ff0a08d0cd25")
+		)
+		(pin "3"
+			(uuid "b4fdb3fd-edde-5e98-921a-6bd1224ba91e")
+		)
+		(pin "4"
+			(uuid "77016e69-e701-5467-8ac5-ea30503a6143")
+		)
+		(instances
+			(project "RC-Sound-SD-ESP32-S3"
+				(path "/512fb11d-855d-546d-8fc8-b371498939df"
+					(reference "CN1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 170.18 102.87 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "11c037bb-9ba3-531d-bfb1-07bc448c5ce6")
+		(property "Reference" "#PWR02"
+			(at 170.18 105.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 164.58 102.87 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 170.18 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 170.18 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 170.18 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e91e1856-1ab8-5050-b5f2-da06912c85d5")
+		)
+		(instances
+			(project "RC-Sound-SD-ESP32-S3"
+				(path "/512fb11d-855d-546d-8fc8-b371498939df"
+					(reference "#PWR02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 170.18 105.41 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "17184110-3950-5cd6-b785-359f6c3cddf9")
+		(property "Reference" "#PWR03"
+			(at 170.18 108.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 164.58 105.41 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 170.18 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 170.18 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 170.18 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "64db574b-5a63-58e6-b2e4-6032bedfb26e")
+		)
+		(instances
+			(project "RC-Sound-SD-ESP32-S3"
+				(path "/512fb11d-855d-546d-8fc8-b371498939df"
+					(reference "#PWR03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "RC-Sound-SD:Conn_UART")
+		(at 345.44 100.33 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "187e751c-6bc6-586a-9302-8b4d952b4bf6")
+		(property "Reference" "J5"
+			(at 345.44 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Port B"
+			(at 345.44 108.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_JST:JST_PH_S4B-PH-K_1x04_P2.00mm_Horizontal"
+			(at 345.44 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 345.44 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 345.44 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "31228b90-5060-51f7-829a-2cc112ebf9f3")
+		)
+		(pin "2"
+			(uuid "4bc46b83-d6bc-51a8-87c7-aca35acd5c9d")
+		)
+		(pin "3"
+			(uuid "512f1b8a-98ba-5532-b210-2e514e4c6140")
+		)
+		(pin "4"
+			(uuid "1e70d70e-0570-5d95-97eb-7cb3ebb6181a")
+		)
+		(instances
+			(project "RC-Sound-SD-ESP32-S3"
+				(path "/512fb11d-855d-546d-8fc8-b371498939df"
+					(reference "J5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 30.48 190.5 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "1ca5efb8-4b8c-5e17-8316-29eeec39034a")
+		(property "Reference" "#FLG03"
+			(at 30.48 192.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 30.48 186.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 30.48 190.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 30.48 190.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 30.48 190.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "42a4342d-9022-59b4-829a-febb5944d5c6")
+		)
+		(instances
+			(project "RC-Sound-SD-ESP32-S3"
+				(path "/512fb11d-855d-546d-8fc8-b371498939df"
+					(reference "#FLG03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 62.23 118.11 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "2149c87e-ae4a-5db7-9c67-9e1ea933c9bd")
+		(property "Reference" "#PWR09"
+			(at 62.23 121.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 56.63 118.11 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 62.23 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 62.23 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 62.23 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "715a50f0-7c43-5808-9f4f-b19db0d92a91")
+		)
+		(instances
+			(project "RC-Sound-SD-ESP32-S3"
+				(path "/512fb11d-855d-546d-8fc8-b371498939df"
+					(reference "#PWR09")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "RC-Sound-SD:Mod_microSD")
+		(at 345.44 175.26 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "221fbd46-88b0-50c0-821e-4e5b31062a9a")
+		(property "Reference" "J9"
+			(at 345.44 165.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "microSD"
+			(at 345.44 185.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "RC-Sound-SD:Mod_microSD_SPI_THT"
+			(at 345.44 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 345.44 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 345.44 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "04c68e01-f002-5916-bcdb-ff48fd28d011")
+		)
+		(pin "2"
+			(uuid "1fb904f6-157c-5ef8-bb9c-5c5d3ded7f73")
+		)
+		(pin "3"
+			(uuid "850ddddd-8e61-53e7-88f5-c06035803252")
+		)
+		(pin "4"
+			(uuid "a61c597b-23d0-57ae-93d4-a3ceb501bad8")
+		)
+		(pin "5"
+			(uuid "d2c70349-a06f-5baf-b8b9-2eefe0c7aac9")
+		)
+		(pin "6"
+			(uuid "572d74ac-ebab-5a74-94ea-3ed1c0a7401d")
+		)
+		(instances
+			(project "RC-Sound-SD-ESP32-S3"
+				(path "/512fb11d-855d-546d-8fc8-b371498939df"
+					(reference "J9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 327.66 181.61 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "22ed72d9-e541-5037-99e4-1ae1cfad2dc2")
+		(property "Reference" "#PWR23"
+			(at 327.66 184.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 322.06 181.61 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 327.66 181.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 327.66 181.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 327.66 181.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8bbb20cc-d01d-50fe-95e8-550dd4585508")
+		)
+		(instances
+			(project "RC-Sound-SD-ESP32-S3"
+				(path "/512fb11d-855d-546d-8fc8-b371498939df"
+					(reference "#PWR23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 104.14 209.55 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "237c4369-fe2e-5425-a57b-1a5a760db142")
+		(property "Reference" "#PWR13"
+			(at 104.14 212.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 109.74 209.55 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 104.14 209.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 104.14 209.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 104.14 209.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "54d78d7d-090d-5f49-bfb6-1507198c2afb")
+		)
+		(instances
+			(project "RC-Sound-SD-ESP32-S3"
+				(path "/512fb11d-855d-546d-8fc8-b371498939df"
+					(reference "#PWR13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 330.2 99.06 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "26b97167-f470-5867-af39-86b3eb85e730")
+		(property "Reference" "#PWR19"
+			(at 330.2 102.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 324.6 99.06 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 330.2 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 330.2 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 330.2 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "75103fe3-25b5-55fd-8b27-e2038416162f")
+		)
+		(instances
+			(project "RC-Sound-SD-ESP32-S3"
+				(path "/512fb11d-855d-546d-8fc8-b371498939df"
+					(reference "#PWR19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 330.2 68.58 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "2e403318-f661-5b1b-9686-1482e3782e46")
+		(property "Reference" "#PWR17"
+			(at 330.2 71.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 324.6 68.58 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 330.2 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 330.2 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 330.2 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d6451eb4-5e56-541b-9124-43639bbabb39")
+		)
+		(instances
+			(project "RC-Sound-SD-ESP32-S3"
+				(path "/512fb11d-855d-546d-8fc8-b371498939df"
+					(reference "#PWR17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 314.96 219.71 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "304f98a4-af65-52f1-89bd-20e92cc4756d")
+		(property "Reference" "#PWR25"
+			(at 314.96 222.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 314.96 223.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 314.96 219.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 314.96 219.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 314.96 219.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b6d897d0-5b51-59dc-8910-9df28eb3ef43")
+		)
+		(instances
+			(project "RC-Sound-SD-ESP32-S3"
+				(path "/512fb11d-855d-546d-8fc8-b371498939df"
+					(reference "#PWR25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "RC-Sound-SD:R_H")
+		(at 270.51 90.17 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "35636d45-06b0-5977-93bc-097257ca0ecb")
+		(property "Reference" "R3"
+			(at 270.51 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100"
+			(at 270.51 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+			(at 270.51 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 270.51 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 270.51 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7585424c-69f4-57f3-88d6-bbbf732d89d9")
+		)
+		(pin "2"
+			(uuid "85cb8244-4bfd-5c10-984b-8cda5f312a10")
+		)
+		(instances
+			(project "RC-Sound-SD-ESP32-S3"
+				(path "/512fb11d-855d-546d-8fc8-b371498939df"
+					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 330.2 125.73 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "3a522452-8480-5e26-b05f-c56425c6fd7c")
+		(property "Reference" "#PWR20"
+			(at 330.2 128.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 324.6 125.73 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 330.2 125.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 330.2 125.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 330.2 125.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f162d3c8-33a0-5fe9-bb5f-b2733cce216d")
+		)
+		(instances
+			(project "RC-Sound-SD-ESP32-S3"
+				(path "/512fb11d-855d-546d-8fc8-b371498939df"
+					(reference "#PWR20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 62.23 63.5 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "3e091109-2a9b-5cee-a092-c98f1f3a5d4e")
+		(property "Reference" "#PWR04"
+			(at 62.23 66.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 56.63 63.5 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 62.23 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 62.23 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 62.23 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5beda532-b753-5be7-a7d6-20071fed2d72")
+		)
+		(instances
+			(project "RC-Sound-SD-ESP32-S3"
+				(path "/512fb11d-855d-546d-8fc8-b371498939df"
+					(reference "#PWR04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 97.79 68.58 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "3ef971cb-4990-5a19-bad4-52361c8e3b93")
+		(property "Reference" "#PWR08"
+			(at 97.79 71.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 103.39 68.58 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 97.79 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 97.79 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 97.79 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1bb4dde4-5ee4-5433-9e23-21d3f3102573")
+		)
+		(instances
+			(project "RC-Sound-SD-ESP32-S3"
+				(path "/512fb11d-855d-546d-8fc8-b371498939df"
+					(reference "#PWR08")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 62.23 66.04 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "3f1869f0-c717-5a7c-9c33-1e7fc2e4d046")
+		(property "Reference" "#PWR05"
+			(at 62.23 69.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 56.63 66.04 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 62.23 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 62.23 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 62.23 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0f82c6a9-d23c-5826-b5cb-f77bfa7ca02a")
+		)
+		(instances
+			(project "RC-Sound-SD-ESP32-S3"
+				(path "/512fb11d-855d-546d-8fc8-b371498939df"
+					(reference "#PWR05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "RC-Sound-SD:R_H")
+		(at 270.51 120.65 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "49befb37-e377-5bbd-83c7-23a917fc21bb")
+		(property "Reference" "R6"
+			(at 270.51 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100"
+			(at 270.51 123.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+			(at 270.51 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 270.51 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 270.51 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b3d4a359-5802-51c0-9871-69fc40e5596d")
+		)
+		(pin "2"
+			(uuid "e72bb9b2-6ce9-5fe8-83fc-b1e78432c408")
+		)
+		(instances
+			(project "RC-Sound-SD-ESP32-S3"
+				(path "/512fb11d-855d-546d-8fc8-b371498939df"
+					(reference "R6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "RC-Sound-SD:R_H")
+		(at 270.51 80.01 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "503dd00c-48e6-5171-8184-fc2245eae52d")
+		(property "Reference" "R2"
+			(at 270.51 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100"
+			(at 270.51 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+			(at 270.51 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 270.51 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 270.51 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "51ebb601-0850-50bc-a97e-8e766b3a4760")
+		)
+		(pin "2"
+			(uuid "a2420c14-6215-5d21-86e9-7ad8ef27a57b")
+		)
+		(instances
+			(project "RC-Sound-SD-ESP32-S3"
+				(path "/512fb11d-855d-546d-8fc8-b371498939df"
+					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "RC-Sound-SD:ESP32-S3-Zero")
+		(at 190.5 110.49 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "5a3350bb-a5ea-5f7b-bc51-89ace1129575")
+		(property "Reference" "U1"
+			(at 190.5 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "ESP32-S3-Zero"
+			(at 190.5 124.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "RC-Sound-SD:ESP32-S3-Zero_THT"
+			(at 190.5 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 190.5 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 190.5 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "453d87a2-86e0-5fc6-9bdf-5f13ae205faa")
+		)
+		(pin "2"
+			(uuid "91caa3a0-8ffe-5948-aa84-d8670f04b66a")
+		)
+		(pin "3"
+			(uuid "48a6940f-2355-594d-ac4c-ad45d09df7d6")
+		)
+		(pin "4"
+			(uuid "9b3fd2c2-1847-5c1f-a563-28f85fa83e95")
+		)
+		(pin "5"
+			(uuid "303ae25b-c541-5286-9b70-fb6187864bb8")
+		)
+		(pin "6"
+			(uuid "79effea8-7d35-5be1-a4d2-3ba56dc19860")
+		)
+		(pin "7"
+			(uuid "6460d950-4d06-5bc1-8e9c-0c1e24b32f0b")
+		)
+		(pin "8"
+			(uuid "ad3ff499-8b15-57d4-b512-2a2715b012dc")
+		)
+		(pin "9"
+			(uuid "8c8fb2be-e952-57d6-8da5-f7f12daa8173")
+		)
+		(pin "10"
+			(uuid "00269cf9-fedf-57f4-a695-b1093d782fbd")
+		)
+		(pin "11"
+			(uuid "49d27005-0623-5ce4-977b-53b6ffdbb0d2")
+		)
+		(pin "12"
+			(uuid "33a9a5e8-ef1b-53d9-9270-f0eb76b59ea0")
+		)
+		(pin "13"
+			(uuid "3e994fc6-35f1-538f-b526-4f22aff3ff8e")
+		)
+		(pin "14"
+			(uuid "a6089973-306f-5c2e-9a61-d11cf1843cec")
+		)
+		(pin "15"
+			(uuid "154da579-9d28-5d53-b610-13e4e0c71712")
+		)
+		(pin "16"
+			(uuid "fe23f86f-f77e-5a45-82c6-83f3f8e572a3")
+		)
+		(pin "17"
+			(uuid "d46d6110-8c10-54a3-af5f-2357bd92366a")
+		)
+		(pin "18"
+			(uuid "0946941b-44d3-5111-a931-9a9d883fab0c")
+		)
+		(instances
+			(project "RC-Sound-SD-ESP32-S3"
+				(path "/512fb11d-855d-546d-8fc8-b371498939df"
+					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 330.2 96.52 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "5cacf7f1-f0f2-522c-aed0-170533df0333")
+		(property "Reference" "#PWR18"
+			(at 330.2 99.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 324.6 96.52 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 330.2 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 330.2 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 330.2 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "daa51481-59dc-54f6-a731-ad3657b81d82")
+		)
+		(instances
+			(project "RC-Sound-SD-ESP32-S3"
+				(path "/512fb11d-855d-546d-8fc8-b371498939df"
+					(reference "#PWR18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "RC-Sound-SD:D_TVS_H")
+		(at 95.25 195.58 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "697444a3-f7df-514c-87d2-cbf88e2980c4")
+		(property "Reference" "D1"
+			(at 95.25 193.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "P6KE15A"
+			(at 95.25 198.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-15_P12.70mm_Horizontal"
+			(at 95.25 195.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 95.25 195.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 95.25 195.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d4628b34-128e-5ddf-b8f9-a65d1899cd1d")
+		)
+		(pin "2"
+			(uuid "1605a97b-4787-526c-b181-6ad5cc8177ca")
+		)
+		(instances
+			(project "RC-Sound-SD-ESP32-S3"
+				(path "/512fb11d-855d-546d-8fc8-b371498939df"
+					(reference "D1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 170.18 100.33 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "6c3c2ec5-dcb2-5787-8794-e4dff1d43238")
+		(property "Reference" "#PWR01"
+			(at 170.18 103.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 164.58 100.33 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 170.18 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 170.18 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 170.18 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e44189ca-2cee-5574-8d55-2c5b6bd00863")
+		)
+		(instances
+			(project "RC-Sound-SD-ESP32-S3"
+				(path "/512fb11d-855d-546d-8fc8-b371498939df"
+					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 64.77 200.66 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "6dbc44a0-c1f8-5059-a0e2-69cffa756cf3")
+		(property "Reference" "#PWR11"
+			(at 64.77 203.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 70.37 200.66 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 64.77 200.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 64.77 200.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 64.77 200.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f76b4c28-6fca-5d48-b5bd-13cb739fc17c")
+		)
+		(instances
+			(project "RC-Sound-SD-ESP32-S3"
+				(path "/512fb11d-855d-546d-8fc8-b371498939df"
+					(reference "#PWR11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 327.66 168.91 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "6fd6e1c1-8115-5021-81a0-a7a851721903")
+		(property "Reference" "#PWR22"
+			(at 327.66 171.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 322.06 168.91 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 327.66 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 327.66 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 327.66 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "19b2cdd3-0ba9-522a-88ed-f8dbfc26d72f")
+		)
+		(instances
+			(project "RC-Sound-SD-ESP32-S3"
+				(path "/512fb11d-855d-546d-8fc8-b371498939df"
+					(reference "#PWR22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 330.2 128.27 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "72a6f9c2-4624-528d-9b5b-eba5042f6dbc")
+		(property "Reference" "#PWR21"
+			(at 330.2 131.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 324.6 128.27 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 330.2 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 330.2 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 330.2 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a060f290-8e89-5a40-b06a-8d5324ed7798")
+		)
+		(instances
+			(project "RC-Sound-SD-ESP32-S3"
+				(path "/512fb11d-855d-546d-8fc8-b371498939df"
+					(reference "#PWR21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "RC-Sound-SD:R_H")
+		(at 270.51 69.85 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "79f57451-7d9c-5c3e-92ef-1d28d70ebebb")
+		(property "Reference" "R1"
+			(at 270.51 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100"
+			(at 270.51 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+			(at 270.51 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 270.51 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 270.51 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "933dc1af-76be-5861-a455-5deaf7fbc789")
+		)
+		(pin "2"
+			(uuid "2bf3fe41-5df1-567e-b941-6857ac15e62b")
+		)
+		(instances
+			(project "RC-Sound-SD-ESP32-S3"
+				(path "/512fb11d-855d-546d-8fc8-b371498939df"
+					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "RC-Sound-SD:R_H")
+		(at 270.51 100.33 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "85bad6f7-9090-5989-afe3-eecd587b28d9")
+		(property "Reference" "R4"
+			(at 270.51 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100"
+			(at 270.51 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+			(at 270.51 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 270.51 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 270.51 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "84b83ed4-4618-5c31-911f-9082fd61ac4c")
+		)
+		(pin "2"
+			(uuid "57a3e7ae-71f0-5c46-a402-2ad2f9958b6c")
+		)
+		(instances
+			(project "RC-Sound-SD-ESP32-S3"
+				(path "/512fb11d-855d-546d-8fc8-b371498939df"
+					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "RC-Sound-SD:R_H")
+		(at 270.51 110.49 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8a0db84a-5c96-5c86-a165-873941796c8a")
+		(property "Reference" "R5"
+			(at 270.51 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100"
+			(at 270.51 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+			(at 270.51 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 270.51 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 270.51 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fb87bbcd-76e3-555e-94b7-06c4572f8a52")
+		)
+		(pin "2"
+			(uuid "cad4d00b-29c6-5b18-b875-fba08441142b")
+		)
+		(instances
+			(project "RC-Sound-SD-ESP32-S3"
+				(path "/512fb11d-855d-546d-8fc8-b371498939df"
+					(reference "R5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 104.14 195.58 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "8d3c0b57-d1d6-54d8-acdb-03f8e867ec93")
+		(property "Reference" "#PWR12"
+			(at 104.14 198.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 109.74 195.58 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 104.14 195.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 104.14 195.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 104.14 195.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2a5e05fd-1679-595a-aeb6-8bb8274a2a83")
+		)
+		(instances
+			(project "RC-Sound-SD-ESP32-S3"
+				(path "/512fb11d-855d-546d-8fc8-b371498939df"
+					(reference "#PWR12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 299.72 219.71 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "8e30319c-7181-5da7-b5ba-bf5a203fc1cf")
+		(property "Reference" "#FLG01"
+			(at 299.72 221.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 299.72 215.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 299.72 219.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 299.72 219.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 299.72 219.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "565f710c-dc8b-5481-bc48-ef572834cfdf")
+		)
+		(instances
+			(project "RC-Sound-SD-ESP32-S3"
+				(path "/512fb11d-855d-546d-8fc8-b371498939df"
+					(reference "#FLG01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 330.2 66.04 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "963e9836-ddfc-52b1-a90b-581c6a5dfb24")
+		(property "Reference" "#PWR16"
+			(at 330.2 69.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 324.6 66.04 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 330.2 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 330.2 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 330.2 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "53764936-44a5-5ed8-a746-98c124828609")
+		)
+		(instances
+			(project "RC-Sound-SD-ESP32-S3"
+				(path "/512fb11d-855d-546d-8fc8-b371498939df"
+					(reference "#PWR16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "RC-Sound-SD:Conn_VLOAD")
+		(at 49.53 199.39 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "bcb8b09a-d0e9-5cfa-af7e-23fd2b8ce7f7")
+		(property "Reference" "CN2"
+			(at 49.53 194.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VLOAD 8-12V"
+			(at 49.53 205 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_JST:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal"
+			(at 49.53 199.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 49.53 199.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 49.53 199.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "d55376d8-b128-5fcf-8fc4-36dddf23f4fe")
+		)
+		(pin "1"
+			(uuid "5e02035b-9b0a-540a-a1e9-4278b01f4fc7")
+		)
+		(instances
+			(project "RC-Sound-SD-ESP32-S3"
+				(path "/512fb11d-855d-546d-8fc8-b371498939df"
+					(reference "CN2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 299.72 219.71 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "bfdacd22-7bb3-5c17-8f5b-42f988961ec1")
+		(property "Reference" "#PWR24"
+			(at 299.72 222.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 299.72 216.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 299.72 219.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 299.72 219.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 299.72 219.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "71c86cc5-0ca4-5bcc-9168-35a4b698129e")
+		)
+		(instances
+			(project "RC-Sound-SD-ESP32-S3"
+				(path "/512fb11d-855d-546d-8fc8-b371498939df"
+					(reference "#PWR24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "RC-Sound-SD:Mod_TPA3118")
+		(at 80.01 119.38 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "cb9104f0-00b4-56c3-95e9-09a3a19b3869")
+		(property "Reference" "J11"
+			(at 80.01 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TPA3118 HW-327"
+			(at 80.01 127.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "RC-Sound-SD:Mod_TPA3118_HW327_THT"
+			(at 80.01 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 80.01 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 80.01 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "08e95b23-8d0c-5202-a6ee-8d911e17e73a")
+		)
+		(pin "2"
+			(uuid "5cc7a122-a84c-5b92-aec3-1839ba08c6bb")
+		)
+		(pin "3"
+			(uuid "49dd1de3-27f7-5be7-a0e1-e6d082a1d0a0")
+		)
+		(pin "4"
+			(uuid "ec602697-34c0-572a-ba52-109ef06a0a60")
+		)
+		(pin "5"
+			(uuid "9df5baa6-891f-5089-a8a8-eb8454cefca5")
+		)
+		(pin "6"
+			(uuid "1fe89bb1-55b5-52c1-8d10-c2f94de89927")
+		)
+		(instances
+			(project "RC-Sound-SD-ESP32-S3"
+				(path "/512fb11d-855d-546d-8fc8-b371498939df"
+					(reference "J11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "RC-Sound-SD:CP_H")
+		(at 190.5 165.1 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "cfb5df85-3dbb-51c6-85d1-288a62c38cec")
+		(property "Reference" "C2"
+			(at 190.5 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100u/10V"
+			(at 190.5 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:CP_Radial_D6.3mm_P2.50mm"
+			(at 190.5 165.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 190.5 165.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 190.5 165.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "33f2dc36-7b33-5e17-a345-fbc81c52119a")
+		)
+		(pin "2"
+			(uuid "7c975d63-cc83-5e71-b996-fb6e2b6d138a")
+		)
+		(instances
+			(project "RC-Sound-SD-ESP32-S3"
+				(path "/512fb11d-855d-546d-8fc8-b371498939df"
+					(reference "C2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "RC-Sound-SD:Conn_Speaker")
+		(at 80.01 154.94 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d22bcb3e-e959-55b8-83a4-fe78211d81e4")
+		(property "Reference" "CN4"
+			(at 80.01 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Lautsprecher"
+			(at 80.01 160.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_JST:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal"
+			(at 80.01 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 80.01 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 80.01 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "620379f3-0a10-5921-af1b-43f80253cab4")
+		)
+		(pin "2"
+			(uuid "41b9dde6-5158-56bf-9db1-5ecb1bee7bb3")
+		)
+		(instances
+			(project "RC-Sound-SD-ESP32-S3"
+				(path "/512fb11d-855d-546d-8fc8-b371498939df"
+					(reference "CN4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "RC-Sound-SD:Conn_UART")
+		(at 345.44 129.54 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d62835f5-edae-52ea-ac2d-f70d279d757d")
+		(property "Reference" "J6"
+			(at 345.44 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Port C"
+			(at 345.44 137.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_JST:JST_PH_S4B-PH-K_1x04_P2.00mm_Horizontal"
+			(at 345.44 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 345.44 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 345.44 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bc0f6cae-b084-5c27-b6b8-723abfd505b5")
+		)
+		(pin "2"
+			(uuid "f72c9e88-5cc6-5aec-a5b9-d78a0f2ba74f")
+		)
+		(pin "3"
+			(uuid "30624413-8e14-5c39-a730-dcc13c73b2cb")
+		)
+		(pin "4"
+			(uuid "160551e5-6281-5a07-a1b6-7900dc15194c")
+		)
+		(instances
+			(project "RC-Sound-SD-ESP32-S3"
+				(path "/512fb11d-855d-546d-8fc8-b371498939df"
+					(reference "J6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "RC-Sound-SD:CP_H")
+		(at 95.25 209.55 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "db2aba0b-f43c-5f57-b2ca-29294cf850d6")
+		(property "Reference" "C1"
+			(at 95.25 207.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "470u/35V"
+			(at 95.25 212.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm"
+			(at 95.25 209.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 95.25 209.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 95.25 209.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a48f855b-1e45-5f99-9621-2690d37443e1")
+		)
+		(pin "2"
+			(uuid "815c6e62-4d5e-5f89-abfa-edc28ed503fe")
+		)
+		(instances
+			(project "RC-Sound-SD-ESP32-S3"
+				(path "/512fb11d-855d-546d-8fc8-b371498939df"
+					(reference "C1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 314.96 219.71 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "eb939f01-716f-519b-91b3-fc288b1cb11c")
+		(property "Reference" "#FLG02"
+			(at 314.96 221.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 314.96 215.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 314.96 219.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 314.96 219.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 314.96 219.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ffce1c73-c479-534a-aa79-6dfe751b9705")
+		)
+		(instances
+			(project "RC-Sound-SD-ESP32-S3"
+				(path "/512fb11d-855d-546d-8fc8-b371498939df"
+					(reference "#FLG02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 97.79 66.04 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "ee21f8cf-054d-5316-b430-a0e3d539cdcd")
+		(property "Reference" "#PWR07"
+			(at 97.79 69.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 103.39 66.04 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 97.79 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 97.79 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 97.79 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d44a8eaa-7533-5444-b5f3-933c34c55904")
+		)
+		(instances
+			(project "RC-Sound-SD-ESP32-S3"
+				(path "/512fb11d-855d-546d-8fc8-b371498939df"
+					(reference "#PWR07")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 62.23 76.2 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "eff03501-7f79-56ed-be9a-13d6e2807ee2")
+		(property "Reference" "#PWR06"
+			(at 62.23 79.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 56.63 76.2 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 62.23 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 62.23 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 62.23 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c6fbc1fe-b24b-5acd-ad2c-3937eeb69c56")
+		)
+		(instances
+			(project "RC-Sound-SD-ESP32-S3"
+				(path "/512fb11d-855d-546d-8fc8-b371498939df"
+					(reference "#PWR06")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 62.23 123.19 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "f78cae16-23ea-5b0f-83ca-bf6a7e0326e6")
+		(property "Reference" "#PWR10"
+			(at 62.23 126.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 56.63 123.19 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 62.23 123.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 62.23 123.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 62.23 123.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2acb3992-3429-5f5b-af14-dc3f50154aae")
+		)
+		(instances
+			(project "RC-Sound-SD-ESP32-S3"
+				(path "/512fb11d-855d-546d-8fc8-b371498939df"
+					(reference "#PWR10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 199.39 165.1 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "fe345ff4-6974-541b-8f89-5bedf5d175e0")
+		(property "Reference" "#PWR15"
+			(at 199.39 168.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 204.99 165.1 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 199.39 165.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 199.39 165.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 199.39 165.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5f71ef2f-a917-5730-afbf-a6f2f993ef47")
+		)
+		(instances
+			(project "RC-Sound-SD-ESP32-S3"
+				(path "/512fb11d-855d-546d-8fc8-b371498939df"
+					(reference "#PWR15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
 )

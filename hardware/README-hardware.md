@@ -42,7 +42,7 @@ Symbole: Projekt-Bibliothek `RC-Sound-SD.kicad_sym` (über `sym-lib-table`), Foo
 Regeldatei `RC-Sound-SD-ESP32-S3.kicad_dru`: DRC meldet VLOAD/Lautsprecher unter 1,0 mm und Audio unter 0,4 mm.
 
 ## Platine (v0.2)
-- 82 x 81 mm, nur grobe Platzierung, keine Leiterbahnen, keine Befestigungslöcher. Verlegen und Feinplatzierung macht der Anwender.
+- 73,9 x 76 mm (vom Anwender enger gestellt), nur Platzierung, keine Leiterbahnen, keine Befestigungslöcher. Verlegen und Feinplatzierung macht der Anwender.
 - Ports A/B/C mit Öffnung zum rechten Rand, CN4 und CN2 am unteren Rand, SD-Slot ragt rechts etwas über den Rand (Karte von außen erreichbar), USB des ESP oben am Rand.
 - GND-Sternpunkt an CN2: der Strom des Verstärkers soll nicht über die Masse von ESP und PCM5102A fließen.
 - Unter dem flach liegenden PCM5102A-Modul und unter den M3-Löchern des HW-327 keine Leiterbahnen führen.
@@ -53,6 +53,7 @@ Regeldatei `RC-Sound-SD-ESP32-S3.kicad_dru`: DRC meldet VLOAD/Lautsprecher unter
 - CN2: "- +" und "VLOAD 8-12V", CN4: "+ -" und "LS 4-8 Ohm".
 - Jedes Bauteil mit Nummer und Wert (R1-R6 100R, C1 470u/35V, C2 100u/10V, D1 P6KE15A mit K an der Kathode), Module mit Namen, neben jedem ESP-Pin seine Funktion.
 - Unterseite: kleine Tabelle mit der Steckerbelegung.
+- Die Pin-Texte in den Footprints von J9 (0,6 mm) und J2 (0,7 mm) sind kleiner als 0,8 mm (DRC-Warnung text_height).
 
 ## Hinweise
 - TPA3118 braucht mindestens 8 V. Mit 3S (9-12,6 V) betreiben, Sicherung im Kabel.

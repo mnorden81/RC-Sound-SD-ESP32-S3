@@ -116,18 +116,19 @@
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R3"
-			(at 3.81 -2.37 0)
+			(at -1.3 0 0)
 			(layer "F.SilkS")
 			(uuid "2f1582b8-24df-427d-b444-d15169d9fe77")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.9 0.9)
+					(thickness 0.135)
 				)
+				(justify right)
 			)
 		)
 		(property "Value" "100"
-			(at 3.81 2.37 0)
+			(at 3.81 0 0)
 			(layer "F.Fab")
 			(uuid "a7c571b6-9131-4bbd-badd-a8343bcb3c52")
 			(effects
@@ -372,18 +373,19 @@
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R1"
-			(at 3.81 -2.37 0)
+			(at -1.3 0 0)
 			(layer "F.SilkS")
 			(uuid "f0c16110-8372-42e5-986d-08bdcd31fb16")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.9 0.9)
+					(thickness 0.135)
 				)
+				(justify right)
 			)
 		)
 		(property "Value" "100"
-			(at 3.81 2.37 0)
+			(at 3.81 0 0)
 			(layer "F.Fab")
 			(uuid "eeaddf80-d162-4d6c-90db-e7b1152b37d9")
 			(effects
@@ -628,18 +630,19 @@
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R5"
-			(at 3.81 -2.37 0)
+			(at -1.3 0 0)
 			(layer "F.SilkS")
 			(uuid "6ffe8503-1651-48d2-a1c2-1494b4b419f3")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.9 0.9)
+					(thickness 0.135)
 				)
+				(justify right)
 			)
 		)
 		(property "Value" "100"
-			(at 3.81 2.37 0)
+			(at 3.81 0 0)
 			(layer "F.Fab")
 			(uuid "ef70a36f-fa83-492a-a0e8-f856bc4d3c35")
 			(effects
@@ -884,7 +887,7 @@
 		(descr "microSD-/TF-Kartenmodul (kleine blaue Platine, 6 Pins, 1 Stiftleiste links, 2 Befestigungsloecher, Slot rechts), Draufsicht. Pad 1 (eckig, oben) bis 6 = VCC, CS, MOSI, SCK, MISO, GND wie J9 im Schaltplan. ACHTUNG: Beschriftung auf dem Modul pruefen, die Pinreihenfolge der Module ist nicht einheitlich. Masse ca. 17,7 x 17,6 mm, Slot ragt rechts ca. 2,5 mm ueber; aus Foto geschaetzt, nachmessen.")
 		(tags "microsd sd card module spi")
 		(property "Reference" "J9"
-			(at 8 -5 0)
+			(at 4.6 -4.7 0)
 			(layer "F.SilkS")
 			(uuid "69055814-1277-42f0-98f0-28aad75ee91d")
 			(effects
@@ -894,15 +897,16 @@
 				)
 			)
 		)
-		(property "Value" "microSD-Modul (3,3 V)"
-			(at 8 17.5 0)
-			(layer "F.Fab")
+		(property "Value" "microSD"
+			(at 6.3 -4.7 0)
+			(layer "F.SilkS")
 			(uuid "e25f1978-b37f-4878-bd64-6397d9b9e0eb")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.9 0.9)
+					(thickness 0.135)
 				)
+				(justify left)
 			)
 		)
 		(property "Datasheet" ""
@@ -1129,7 +1133,7 @@
 		(descr "Diode, DO-15 series, Axial, Horizontal, pin pitch=12.7mm, , length*diameter=7.6*3.6mm^2, , http://www.diodes.com/_files/packages/DO-15.pdf")
 		(tags "Diode DO-15 series Axial Horizontal pin pitch 12.7mm  length 7.6mm diameter 3.6mm")
 		(property "Reference" "D1"
-			(at 6.35 -2.92 0)
+			(at -1.9 0 0)
 			(layer "F.SilkS")
 			(uuid "bcf410d2-84d5-4c7e-bf01-aa906eea993e")
 			(effects
@@ -1137,16 +1141,17 @@
 					(size 1 1)
 					(thickness 0.15)
 				)
+				(justify right)
 			)
 		)
 		(property "Value" "P6KE15A"
-			(at 6.85 2.92 0)
-			(layer "F.Fab")
+			(at 6.35 -3.05 0)
+			(layer "F.SilkS")
 			(uuid "9c96ae67-6ba9-49c6-a218-648467e532af")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.9 0.9)
+					(thickness 0.135)
 				)
 			)
 		)
@@ -1467,7 +1472,7 @@
 		(descr "PCM5102A-DAC-Modul (GY-PCM5102, lila) FLACH, Draufsicht, Bauteilseite oben. Pads 1-6 = Stiftleiste links (1 VIN unten, 2 GND, 3 LCK, 4 DIN, 5 BCK, 6 SCK oben, wie J2). Pads 7-10 = G, R, G, L an der oberen Langkante (Audio-Ausgang, 2,54 mm Raster, Position aus Foto). Modul ca. 31 x 16 mm (Klinkenbuchse ragt unten ca. 2 mm ueber), aus Foto geschaetzt, vor dem Layout am echten Modul nachmessen. Die 5 unbeschrifteten Pads der Oberkante (1-4 und eins ohne Nummer) sind nicht bestueckt/verbunden.")
 		(tags "pcm5102a dac i2s module flat")
 		(property "Reference" "J2"
-			(at 14 -4.6 90)
+			(at 8.8 -4.88 90)
 			(layer "F.SilkS")
 			(uuid "85260d12-f321-4dbd-b6dd-dcbca5cf9e45")
 			(effects
@@ -1477,14 +1482,14 @@
 				)
 			)
 		)
-		(property "Value" "PCM5102A-Modul"
-			(at 14 18.2 90)
-			(layer "F.Fab")
+		(property "Value" "PCM5102A"
+			(at 16.3 -4.88 90)
+			(layer "F.SilkS")
 			(uuid "b32097ff-9870-459e-8553-64b687f44e18")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.9 0.9)
+					(thickness 0.135)
 				)
 			)
 		)
@@ -1854,7 +1859,7 @@
 		(descr "CP, Radial series, Radial, pin pitch=5.00mm, , diameter=10mm, Electrolytic Capacitor")
 		(tags "CP Radial series Radial pin pitch 5.00mm  diameter 10mm Electrolytic Capacitor")
 		(property "Reference" "C1"
-			(at 2.5 -6.25 0)
+			(at -3.75 -2.9 90)
 			(layer "F.SilkS")
 			(uuid "6e8bd162-1c0e-4597-a957-c67da7328f54")
 			(effects
@@ -1865,13 +1870,13 @@
 			)
 		)
 		(property "Value" "470u/35V"
-			(at 2.5 6.25 0)
-			(layer "F.Fab")
+			(at -3.75 2.2 90)
+			(layer "F.SilkS")
 			(uuid "967cc00a-6f3a-46b5-ba9b-6562bd9a9260")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.9 0.9)
+					(thickness 0.135)
 				)
 			)
 		)
@@ -3923,18 +3928,18 @@
 		(descr "JST PH series connector, S2B-PH-K (http://www.jst-mfg.com/product/pdf/eng/ePH.pdf), generated with kicad-footprint-generator")
 		(tags "connector JST PH top entry")
 		(property "Reference" "CN2"
-			(at 1 -2.55 0)
+			(at 4.55 3.3 90)
 			(layer "F.SilkS")
 			(uuid "e5e2bd12-5dc6-40b0-a399-c490dc65ab3f")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.9 0.9)
+					(thickness 0.135)
 				)
 			)
 		)
 		(property "Value" "VLOAD 8-12V"
-			(at 1 7.45 0)
+			(at 1 3 0)
 			(layer "F.Fab")
 			(uuid "88f8c0c7-ee1b-4b70-8379-207148e7c57c")
 			(effects
@@ -4420,18 +4425,19 @@
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R4"
-			(at 3.81 -2.37 0)
+			(at -1.3 0 0)
 			(layer "F.SilkS")
 			(uuid "c9f04403-5942-4c6f-8d23-5a173dc14a16")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.9 0.9)
+					(thickness 0.135)
 				)
+				(justify right)
 			)
 		)
 		(property "Value" "100"
-			(at 3.81 2.37 0)
+			(at 3.81 0 0)
 			(layer "F.Fab")
 			(uuid "c86bf054-aeb5-439e-a4a2-33a8148a36fb")
 			(effects
@@ -4676,7 +4682,7 @@
 		(descr "TPA3118-Mono-Verstaerkermodul HW-327 (blaue Platine), Draufsicht Bauteilseite oben, zum Einloeten auf die Platine. Pads: 1 IN (eckig), 2 IN-GND, 3 POWER +, 4 POWER -, 5 OUT +, 6 OUT -, 7/8 MUTE (am Modul offen lassen, nicht im Schaltplan). Lage der Loecher und Masse (ca. 45,4 x 35 mm, Befestigung 39,7 x 29,1 mm) aus dem Foto bei angenommenen 2,54 mm Raster der IN-Pads geschaetzt: VOR dem Layout am echten Modul nachmessen. Belegung IN/GND (Pad 1/2) mit Multimeter pruefen: GND-Pad hat Durchgang zu POWER -.")
 		(tags "tpa3118 hw-327 amplifier module mono")
 		(property "Reference" "J11"
-			(at 26.28 -12.5 0)
+			(at 8.04 26.44 0)
 			(layer "F.SilkS")
 			(uuid "969904fb-b153-41ae-8258-9b75ae13edad")
 			(effects
@@ -4687,14 +4693,15 @@
 			)
 		)
 		(property "Value" "TPA3118 HW-327"
-			(at 0.83 -22.61 270)
-			(layer "F.Fab")
+			(at 11.04 26.44 0)
+			(layer "F.SilkS")
 			(uuid "712dd4af-37b0-4161-b393-9fcbe10b7bf8")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.9 0.9)
+					(thickness 0.135)
 				)
+				(justify left)
 			)
 		)
 		(property "Datasheet" ""
@@ -5039,18 +5046,19 @@
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R6"
-			(at 3.81 -2.37 0)
+			(at -1.3 0 0)
 			(layer "F.SilkS")
 			(uuid "a73280f8-3228-4d9b-802a-6bbd26249eb4")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.9 0.9)
+					(thickness 0.135)
 				)
+				(justify right)
 			)
 		)
 		(property "Value" "100"
-			(at 3.81 2.37 0)
+			(at 3.81 0 0)
 			(layer "F.Fab")
 			(uuid "25cefb89-45fe-4b92-bf7d-6f8fd390b925")
 			(effects
@@ -5295,18 +5303,18 @@
 		(descr "JST PH series connector, S2B-PH-K (http://www.jst-mfg.com/product/pdf/eng/ePH.pdf), generated with kicad-footprint-generator")
 		(tags "connector JST PH top entry")
 		(property "Reference" "CN4"
-			(at 1 -2.55 0)
+			(at 4.55 3.3 90)
 			(layer "F.SilkS")
 			(uuid "b7c76b6f-e303-46f7-b95b-5eb5caaa9eab")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.9 0.9)
+					(thickness 0.135)
 				)
 			)
 		)
 		(property "Value" "Lautsprecher"
-			(at 1 7.45 0)
+			(at 1 3 0)
 			(layer "F.Fab")
 			(uuid "7cfd7a14-d1c4-43a6-9383-7d361dafa371")
 			(effects
@@ -5792,7 +5800,7 @@
 		(descr "CP, Radial series, Radial, pin pitch=2.50mm, , diameter=6.3mm, Electrolytic Capacitor")
 		(tags "CP Radial series Radial pin pitch 2.50mm  diameter 6.3mm Electrolytic Capacitor")
 		(property "Reference" "C2"
-			(at 1.25 -4.4 0)
+			(at -3.3 0 0)
 			(layer "F.SilkS")
 			(uuid "5235bbb3-6f36-4141-b989-c0bc286923c9")
 			(effects
@@ -5800,17 +5808,19 @@
 					(size 1 1)
 					(thickness 0.15)
 				)
+				(justify right)
 			)
 		)
 		(property "Value" "100u/10V"
-			(at 8.21 2.55 0)
-			(layer "F.Fab")
+			(at 5.4 0 0)
+			(layer "F.SilkS")
 			(uuid "8ecf9757-0883-437d-9438-43dfdab566d1")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.9 0.9)
+					(thickness 0.135)
 				)
+				(justify left)
 			)
 		)
 		(property "Datasheet" ""
@@ -7301,18 +7311,18 @@
 		(descr "JST PH series connector, S4B-PH-K (http://www.jst-mfg.com/product/pdf/eng/ePH.pdf), generated with kicad-footprint-generator")
 		(tags "connector JST PH top entry")
 		(property "Reference" "CN1"
-			(at 3 -2.55 90)
+			(at 3 3.65 90)
 			(layer "F.SilkS")
 			(uuid "ae1e4410-252b-4fad-b6b8-d19204eeaab9")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.9 0.9)
+					(thickness 0.135)
 				)
 			)
 		)
 		(property "Value" "Port A (Eingang)"
-			(at 3 7.45 90)
+			(at 3 -1.837e-16 0)
 			(layer "F.Fab")
 			(uuid "2909118a-acf0-4aec-990f-d53d6d5288c8")
 			(effects
@@ -7816,18 +7826,19 @@
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R2"
-			(at 3.81 -2.37 0)
+			(at -1.3 0 0)
 			(layer "F.SilkS")
 			(uuid "db3e90b1-ed80-4199-963f-ec00bf10edc9")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.9 0.9)
+					(thickness 0.135)
 				)
+				(justify right)
 			)
 		)
 		(property "Value" "100"
-			(at 3.81 2.37 0)
+			(at 3.81 0 0)
 			(layer "F.Fab")
 			(uuid "f085490c-5295-42e4-b15f-09521c24b602")
 			(effects
@@ -8072,7 +8083,7 @@
 		(descr "Waveshare ESP32-S3-Zero, nur 2x9 Header-Pins, Reihenabstand 15.24 mm, USB oben. Loetpads 14-16 und Rueckseitenpads nicht enthalten. Vor Layout am echten Board pruefen")
 		(tags "esp32 s3 zero waveshare")
 		(property "Reference" "U1"
-			(at 0 -14 0)
+			(at 0 13.5 0)
 			(layer "F.SilkS")
 			(uuid "97d1cf52-35ba-47fe-9ace-f5f69da008cf")
 			(effects
@@ -8083,13 +8094,13 @@
 			)
 		)
 		(property "Value" "ESP32-S3-Zero"
-			(at 0 13.3 0)
-			(layer "F.Fab")
+			(at 0 15.2 0)
+			(layer "F.SilkS")
 			(uuid "885e9555-9f15-43b8-8896-43189647723a")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.9 0.9)
+					(thickness 0.135)
 				)
 			)
 		)
@@ -8354,18 +8365,18 @@
 		(descr "JST PH series connector, S4B-PH-K (http://www.jst-mfg.com/product/pdf/eng/ePH.pdf), generated with kicad-footprint-generator")
 		(tags "connector JST PH top entry")
 		(property "Reference" "J6"
-			(at 3 -2.55 90)
+			(at 3 3.65 90)
 			(layer "F.SilkS")
 			(uuid "2b572b2d-66e1-4dfa-a5ae-d422cab97140")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.9 0.9)
+					(thickness 0.135)
 				)
 			)
 		)
 		(property "Value" "Port C"
-			(at 3 7.45 90)
+			(at 3 -1.837e-16 0)
 			(layer "F.Fab")
 			(uuid "9464807a-7862-4603-b9ce-87108772aab4")
 			(effects
@@ -8869,18 +8880,18 @@
 		(descr "JST PH series connector, S4B-PH-K (http://www.jst-mfg.com/product/pdf/eng/ePH.pdf), generated with kicad-footprint-generator")
 		(tags "connector JST PH top entry")
 		(property "Reference" "J5"
-			(at 3 -2.55 90)
+			(at 3 3.65 90)
 			(layer "F.SilkS")
 			(uuid "2153262d-6fb2-4f28-9209-c4836b0347fe")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.9 0.9)
+					(thickness 0.135)
 				)
 			)
 		)
 		(property "Value" "Port B"
-			(at 3 7.45 90)
+			(at 3 -1.837e-16 0)
 			(layer "F.Fab")
 			(uuid "1fe3b544-c9d2-4af5-bc72-a5b7c5d362de")
 			(effects
@@ -9417,7 +9428,7 @@
 		(layer "Edge.Cuts")
 		(uuid "92a992e6-c048-43c9-9019-a1a34a19fcef")
 	)
-	(gr_text "RC-Sound-SD-ESP32-S3 v0.1"
+	(gr_text "RC-Sound-SD-ESP32-S3 v0.2"
 		(at 112.29 107.35 270)
 		(layer "F.SilkS")
 		(uuid "11f13d20-bab6-410e-b691-9139c89727ea")
@@ -9427,18 +9438,7 @@
 				(thickness 0.18)
 			)
 		)
-	)
-	(gr_text "B"
-		(at 171 130 0)
-		(layer "F.SilkS")
-		(uuid "29f9a278-cd9e-45fb-8b3d-da64b7a93bdc")
-		(effects
-			(font
-				(size 1.2 1.2)
-				(thickness 0.18)
-			)
-		)
-	)
+	)
 	(gr_text "PiperPilot"
 		(at 109.29 107.35 270)
 		(layer "F.SilkS")
@@ -9449,28 +9449,548 @@
 				(thickness 0.15)
 			)
 		)
-	)
-	(gr_text "A"
-		(at 171 118 0)
-		(layer "F.SilkS")
-		(uuid "9850d2c4-b2dc-4f43-b0f3-6a2e668533d1")
-		(effects
-			(font
-				(size 1.2 1.2)
-				(thickness 0.18)
-			)
-		)
-	)
-	(gr_text "C"
-		(at 171 142 0)
-		(layer "F.SilkS")
-		(uuid "bb2b21ea-635e-4065-a421-3537536dba5d")
-		(effects
-			(font
-				(size 1.2 1.2)
-				(thickness 0.18)
-			)
-		)
-	)
+	)
 	(embedded_fonts no)
+	(gr_text "-"
+		(at 173.7 122 0)
+		(layer "F.SilkS")
+		(uuid "2bbec3ce-162b-4dd0-9d38-01ee5b475492")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify right)
+		)
+	)
+	(gr_text "+"
+		(at 173.7 120 0)
+		(layer "F.SilkS")
+		(uuid "70db5eee-1457-43c1-99d5-101902c0ab5b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify right)
+		)
+	)
+	(gr_text "RX"
+		(at 173.7 118 0)
+		(layer "F.SilkS")
+		(uuid "50779c27-19b8-4a79-9d80-f95009d812fd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify right)
+		)
+	)
+	(gr_text "TX"
+		(at 173.7 116 0)
+		(layer "F.SilkS")
+		(uuid "04a817f0-7eec-4c87-bcb6-52bf592bf278")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify right)
+		)
+	)
+	(gr_text "PORT A (CRSF)"
+		(at 170.7 119 90)
+		(layer "F.SilkS")
+		(uuid "ba9f0da6-37b5-4ffa-a12f-360c7df9177a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "-"
+		(at 173.7 134 0)
+		(layer "F.SilkS")
+		(uuid "df80ac44-f06e-4794-82ff-66780845c606")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify right)
+		)
+	)
+	(gr_text "+"
+		(at 173.7 132 0)
+		(layer "F.SilkS")
+		(uuid "abeb8f7f-faea-4189-b20b-20169c960c0a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify right)
+		)
+	)
+	(gr_text "TX"
+		(at 173.7 130 0)
+		(layer "F.SilkS")
+		(uuid "c6dbba0d-3325-45a1-93a0-32dcfd2e0466")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify right)
+		)
+	)
+	(gr_text "RX"
+		(at 173.7 128 0)
+		(layer "F.SilkS")
+		(uuid "7096ce42-3a8d-4444-a450-213f3d588adc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify right)
+		)
+	)
+	(gr_text "PORT B"
+		(at 170.7 131 90)
+		(layer "F.SilkS")
+		(uuid "3e00eecf-cc2a-49cb-b494-746666df071a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "-"
+		(at 173.7 146 0)
+		(layer "F.SilkS")
+		(uuid "efe27a75-b2b1-4f51-a2b7-2dbea139d3d9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify right)
+		)
+	)
+	(gr_text "+"
+		(at 173.7 144 0)
+		(layer "F.SilkS")
+		(uuid "1f4cc64f-eb44-488d-b9f2-7baf629dd13d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify right)
+		)
+	)
+	(gr_text "TX"
+		(at 173.7 142 0)
+		(layer "F.SilkS")
+		(uuid "c190626e-a0e7-4d21-bd52-8626b1849afa")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify right)
+		)
+	)
+	(gr_text "RX"
+		(at 173.7 140 0)
+		(layer "F.SilkS")
+		(uuid "7e8cfd35-30af-417b-976a-89a266135d25")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify right)
+		)
+	)
+	(gr_text "PORT C"
+		(at 170.7 143 90)
+		(layer "F.SilkS")
+		(uuid "e76ef75f-c69d-4030-b731-e91a55c5a485")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "R1-R6 100R"
+		(at 164.8 136.7 0)
+		(layer "F.SilkS")
+		(uuid "9ee46ea6-2ccd-4ad3-b883-92f00638085c")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.135)
+			)
+		)
+	)
+	(gr_text "+"
+		(at 164.5 156.5 0)
+		(layer "F.SilkS")
+		(uuid "82d2b4ea-2ada-4968-b4df-224cd2e69a9c")
+		(effects
+			(font
+				(size 1.2 1.2)
+				(thickness 0.18)
+			)
+		)
+	)
+	(gr_text "-"
+		(at 166.5 156.5 0)
+		(layer "F.SilkS")
+		(uuid "141d72bf-4f26-49e5-9a29-8a23f0c0c0a9")
+		(effects
+			(font
+				(size 1.2 1.2)
+				(thickness 0.18)
+			)
+		)
+	)
+	(gr_text "LS 4-8 Ohm"
+		(at 160.8 161.6 90)
+		(layer "F.SilkS")
+		(uuid "648dbb6f-3012-4e73-af65-0de31461d0e4")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.135)
+			)
+		)
+	)
+	(gr_text "-"
+		(at 175.5 156.5 0)
+		(layer "F.SilkS")
+		(uuid "fea1b01e-0633-48a1-b0b5-7702f99de081")
+		(effects
+			(font
+				(size 1.2 1.2)
+				(thickness 0.18)
+			)
+		)
+	)
+	(gr_text "+"
+		(at 177.5 156.5 0)
+		(layer "F.SilkS")
+		(uuid "7d67a9a4-fddd-4be7-b703-22c5f196e59a")
+		(effects
+			(font
+				(size 1.2 1.2)
+				(thickness 0.18)
+			)
+		)
+	)
+	(gr_text "VLOAD 8-12V"
+		(at 171 161.6 90)
+		(layer "F.SilkS")
+		(uuid "3f8b19a8-9818-4e63-8b22-aa08a57d965c")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(gr_text "5V"
+		(at 140.6 91.59 0)
+		(layer "F.SilkS")
+		(uuid "ab46afce-ba2c-4692-a08f-f4528d5be0e8")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+			(justify right)
+		)
+	)
+	(gr_text "GND"
+		(at 140.6 94.13 0)
+		(layer "F.SilkS")
+		(uuid "ed4c7933-c7f0-48de-b218-69f275f9db24")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+			(justify right)
+		)
+	)
+	(gr_text "3V3"
+		(at 140.6 96.67 0)
+		(layer "F.SilkS")
+		(uuid "1f027a2c-e148-4471-8343-eb5179277d0a")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+			(justify right)
+		)
+	)
+	(gr_text "IO1"
+		(at 140.6 99.21 0)
+		(layer "F.SilkS")
+		(uuid "b34ddcca-e6fc-491c-afd4-29ce0202f546")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+			(justify right)
+		)
+	)
+	(gr_text "DIN"
+		(at 140.6 101.8 0)
+		(layer "F.SilkS")
+		(uuid "64c63761-1609-4ad4-8dda-e5a16228b3e8")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+			(justify right)
+		)
+	)
+	(gr_text "BCK"
+		(at 140.6 104.3 0)
+		(layer "F.SilkS")
+		(uuid "6125e266-f1a5-430f-a7fa-9fe43e988f74")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+			(justify right)
+		)
+	)
+	(gr_text "LCK"
+		(at 140.6 106.8 0)
+		(layer "F.SilkS")
+		(uuid "25387525-e620-4a87-821d-5cdede46a709")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+			(justify right)
+		)
+	)
+	(gr_text "C RX"
+		(at 140.6 109.4 0)
+		(layer "F.SilkS")
+		(uuid "6028c622-73d3-4e5d-b647-8b2318c6dbb7")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+			(justify right)
+		)
+	)
+	(gr_text "C TX"
+		(at 140.6 111.9 0)
+		(layer "F.SilkS")
+		(uuid "4918ced1-2433-49ae-a2a5-2e2922af2c06")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+			(justify right)
+		)
+	)
+	(gr_text "A TX"
+		(at 159.4 91.59 0)
+		(layer "F.SilkS")
+		(uuid "3fb982eb-19a4-4f1c-888d-89bd40bbecc1")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "A RX"
+		(at 159.4 94.13 0)
+		(layer "F.SilkS")
+		(uuid "82ee04e2-96b7-4346-8090-cb1e232b473e")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "MISO"
+		(at 159.4 96.67 0)
+		(layer "F.SilkS")
+		(uuid "75bda23d-ca51-455a-b3c5-cff7b16bbd3e")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "SCK"
+		(at 159.4 99.21 0)
+		(layer "F.SilkS")
+		(uuid "6f60988b-375c-4490-b6c4-d9880a7cd2b0")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "MOSI"
+		(at 159.4 101.8 0)
+		(layer "F.SilkS")
+		(uuid "1f7321e5-9119-418c-b0b8-6d940ef37d6b")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "CS"
+		(at 159.4 104.3 0)
+		(layer "F.SilkS")
+		(uuid "c9a606af-333e-400d-9774-6c164018b1b0")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "IO9"
+		(at 159.4 106.8 0)
+		(layer "F.SilkS")
+		(uuid "3f738554-2263-4e13-84ed-fd58670b5607")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "B TX"
+		(at 159.4 109.4 0)
+		(layer "F.SilkS")
+		(uuid "d234f209-37ba-48ec-8084-0df00b2e236f")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "B RX"
+		(at 159.4 111.9 0)
+		(layer "F.SilkS")
+		(uuid "f0c01fe7-3c76-4b55-80ef-b614dfed0973")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "RC-Sound-SD-ESP32-S3  PiperPilot"
+		(at 150 142 0)
+		(layer "B.SilkS")
+		(uuid "2c52b66d-4f0e-4d59-8b53-185b557069df")
+		(effects
+			(font
+				(size 1.2 1.2)
+				(thickness 0.18)
+			)
+			(justify left mirror)
+		)
+	)
+	(gr_text "PORT A (CRSF): - + RX TX"
+		(at 150 144.2 0)
+		(layer "B.SilkS")
+		(uuid "223c5899-3608-4e23-b75d-d0c6ea0b34b1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left mirror)
+		)
+	)
+	(gr_text "PORT B / C:    - + TX RX"
+		(at 150 146.4 0)
+		(layer "B.SilkS")
+		(uuid "37197e8f-d3bf-49cf-a140-b14f659403e7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left mirror)
+		)
+	)
+	(gr_text "VLOAD 8-12V (3S): - +"
+		(at 150 148.6 0)
+		(layer "B.SilkS")
+		(uuid "ec043111-cb5f-499f-b334-692c1d2562c7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left mirror)
+		)
+	)
+	(gr_text "LS 4-8 Ohm: + -"
+		(at 150 150.8 0)
+		(layer "B.SilkS")
+		(uuid "0fb04bee-0823-4712-94ef-055a8beb1ea4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left mirror)
+		)
+	)
+	(gr_text "RX/TX aus Sicht der Platine"
+		(at 150 153 0)
+		(layer "B.SilkS")
+		(uuid "193615b6-daed-4b95-8892-8fdcddcd31b1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left mirror)
+		)
+	)
 )

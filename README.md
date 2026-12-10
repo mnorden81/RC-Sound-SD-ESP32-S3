@@ -5,7 +5,7 @@ Elektrisch ist es das Multiswitch-Sound-Modul ohne die acht Schaltausgänge.
 
 Autor: PiperPilot
 
-> **Stand v0.1 (2026-12-10): Entwurf.** Schaltplan und grobe Bauteilplatzierung, noch nicht geroutet, nicht gebaut, nicht getestet. Vor dem Layout ERC in KiCad ausführen und alle Modul-Footprints am echten Teil nachmessen.
+> **Stand v0.2 (2026-12-10): Entwurf.** Schaltplan, grobe Bauteilplatzierung und Bestückungsdruck, noch nicht geroutet, nicht gebaut, nicht getestet. Vor dem Layout ERC in KiCad ausführen und alle Modul-Footprints am echten Teil nachmessen.
 
 ![Schaltplan](docs/bilder/schaltplan-v0.1.png)
 

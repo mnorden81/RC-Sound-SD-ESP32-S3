@@ -1,0 +1,11 @@
+(version 1)
+
+# Mindestbreiten fuer Strom fuehrende Leitungen (Netzklassen siehe Projekteinstellungen)
+# GND ist in der Klasse Power (Standardbreite 1,5 mm), darf aber an kleinen Teilen duenner sein.
+(rule "Power Mindestbreite"
+	(condition "A.NetClass == 'Power' && A.NetName != 'GND'")
+	(constraint track_width (min 1.0mm)))
+
+(rule "Audio Mindestbreite"
+	(condition "A.NetClass == 'Audio'")
+	(constraint track_width (min 0.4mm)))

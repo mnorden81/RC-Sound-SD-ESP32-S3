@@ -1,0 +1,43 @@
+# RC-Sound-SD-ESP32-S3
+
+Eigenständiges RC-Soundmodul mit **Waveshare ESP32-S3-Zero**, **microSD-Karte**, **PCM5102A** (I2S-DAC) und **TPA3118-Verstärker (HW-327)**.
+Elektrisch ist es das Multiswitch-Sound-Modul ohne die acht Schaltausgänge.
+
+Autor: PiperPilot
+
+> **Stand v0.1 (2026-12-10): Entwurf.** Schaltplan und grobe Bauteilplatzierung, noch nicht geroutet, nicht gebaut, nicht getestet. Vor dem Layout ERC in KiCad ausführen und alle Modul-Footprints am echten Teil nachmessen.
+
+![Schaltplan](docs/bilder/schaltplan-v0.1.png)
+
+## Aufbau
+| Teil | Aufgabe |
+|---|---|
+| ESP32-S3-Zero (U1) | Steuerung, WLAN, Status-LED (WS2812 an IO21), BOOT-Taste |
+| PCM5102A-Modul (J2) | I2S-DAC, nur Ausgang L (mono) wird benutzt |
+| TPA3118 HW-327 (J11) | Mono-Verstärker, 8-24 V, versorgt aus VLOAD |
+| microSD-Modul (J9) | Sounds auf SD-Karte, 3,3-V-Modul |
+| CN1 / J5 / J6 | Port A (Eingang, Empfänger), Port B, Port C: JST PH 4-polig, je als CRSF, S.Port oder GPS wählbar |
+| CN2 | VLOAD 8-12 V (3S) für den Verstärker, Sicherung im Kabel |
+| CN4 | Lautsprecher 4-8 Ohm |
+| R1-R6 | 100 Ohm THT, Schutz der Port-Leitungen |
+
+## Pinbelegung ESP32-S3-Zero
+| Funktion | GPIO |
+|---|---|
+| I2S DOUT / BCLK / LRCK | IO2 / IO3 / IO4 |
+| microSD CS / MOSI / SCK / MISO | IO10 / IO11 / IO12 / IO13 |
+| Port A (CRSF-Eingang) RX / TX | IO44 / IO43 |
+| Port B RX / TX | IO7 / IO8 |
+| Port C RX / TX | IO5 / IO6 |
+| Status-LED (auf dem Board) | IO21 |
+| frei (Reserve) | IO1, IO9 |
+
+I2S und Ports sind gleich belegt wie beim ESP32-Sound-Mini-S3, neu ist nur die SD-Karte an IO10-IO13.
+
+## Ordner
+- `hardware/` KiCad-Projekt (Schaltplan, Platine mit grober Platzierung, Projekt-Footprints, Schaltplan als PDF), siehe [hardware/README-hardware.md](hardware/README-hardware.md)
+- `firmware/` folgt (geplant: Multiswitch-Sound-Firmware als Board-Variante ohne Schaltausgänge)
+- `docs/` Bilder und Dokumentation
+
+## Lizenz
+GPL-3.0, siehe [LICENSE](LICENSE).

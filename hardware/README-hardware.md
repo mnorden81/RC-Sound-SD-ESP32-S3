@@ -1,9 +1,9 @@
-# RC-Sound-SD-ESP32-S3 Hardware (v0.1, Entwurf)
+# RC-Sound-SD-ESP32-S3 Hardware (v0.2, Entwurf)
 
 KiCad-Projekt: `RC-Sound-SD-ESP32-S3.kicad_pro` öffnen. Erstellt im KiCad-7-Format, KiCad 9 öffnet und aktualisiert es beim Speichern.
 Schaltplan als PDF: `RC-Sound-SD-ESP32-S3.pdf`.
 
-![Grobe Platzierung](../docs/bilder/platzierung-v0.1.png)
+![Platzierung und Bestückungsdruck](../docs/bilder/platzierung-v0.2.png)
 
 ## Teile
 | Ref | Teil | Footprint | Hinweis |
@@ -41,11 +41,18 @@ Symbole: Projekt-Bibliothek `RC-Sound-SD.kicad_sym` (über `sym-lib-table`), Foo
 
 Regeldatei `RC-Sound-SD-ESP32-S3.kicad_dru`: DRC meldet VLOAD/Lautsprecher unter 1,0 mm und Audio unter 0,4 mm.
 
-## Platine (v0.1)
-- 82 x 76 mm, nur grobe Platzierung, keine Leiterbahnen, keine Befestigungslöcher. Verlegen und Feinplatzierung macht der Anwender.
+## Platine (v0.2)
+- 82 x 81 mm, nur grobe Platzierung, keine Leiterbahnen, keine Befestigungslöcher. Verlegen und Feinplatzierung macht der Anwender.
 - Ports A/B/C mit Öffnung zum rechten Rand, CN4 und CN2 am unteren Rand, SD-Slot ragt rechts etwas über den Rand (Karte von außen erreichbar), USB des ESP oben am Rand.
 - GND-Sternpunkt an CN2: der Strom des Verstärkers soll nicht über die Masse von ESP und PCM5102A fließen.
 - Unter dem flach liegenden PCM5102A-Modul und unter den M3-Löchern des HW-327 keine Leiterbahnen führen.
+
+## Bestückungsdruck (ab v0.2)
+- Oberseite: an jedem Port-Pin "-", "+", "RX", "TX", darüber PORT A (CRSF), PORT B, PORT C. RX/TX gelten aus Sicht der Platine: an RX kommt das TX-Signal des Gegenübers an.
+- Port A von unten (Pin 1, eckiges Pad) nach oben: - + RX TX. Port B/C: - + TX RX.
+- CN2: "- +" und "VLOAD 8-12V", CN4: "+ -" und "LS 4-8 Ohm".
+- Jedes Bauteil mit Nummer und Wert (R1-R6 100R, C1 470u/35V, C2 100u/10V, D1 P6KE15A mit K an der Kathode), Module mit Namen, neben jedem ESP-Pin seine Funktion.
+- Unterseite: kleine Tabelle mit der Steckerbelegung.
 
 ## Hinweise
 - TPA3118 braucht mindestens 8 V. Mit 3S (9-12,6 V) betreiben, Sicherung im Kabel.

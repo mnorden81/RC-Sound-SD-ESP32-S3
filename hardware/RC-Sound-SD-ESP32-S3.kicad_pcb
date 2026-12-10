@@ -9993,22 +9993,6 @@
 		)
 	)
 	(segment
-		(start 187.23 100.43)
-		(end 187.15 100.35)
-		(width 0.2)
-		(layer "F.Cu")
-		(net 0)
-		(uuid "5ff5369e-7bc4-4084-bdce-ebb6f629e0ca")
-	)
-	(segment
-		(start 187.15 100.19)
-		(end 187.15 100.35)
-		(width 0.2)
-		(layer "F.Cu")
-		(net 0)
-		(uuid "d3310952-ba8e-4889-98ab-23511129ac08")
-	)
-	(segment
 		(start 175.25 143.0483)
 		(end 175.8448 143.0483)
 		(width 0.3)

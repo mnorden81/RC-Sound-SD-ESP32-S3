@@ -36,7 +36,7 @@ I2S und Ports sind gleich belegt wie beim ESP32-Sound-Mini-S3, neu ist nur die S
 
 ## Ordner
 - `hardware/` KiCad-Projekt (Schaltplan, Platine mit grober Platzierung, Projekt-Footprints, Schaltplan als PDF), siehe [hardware/README-hardware.md](hardware/README-hardware.md)
-- `firmware/` folgt (geplant: Multiswitch-Sound-Firmware als Board-Variante ohne Schaltausgänge)
+- `firmware/` Hinweise zur Firmware: das Modul benutzt die Firmware des RC-Multiswitch-Sound-ESP32-S3 ab v1.22 (Einstellung „Platine“), siehe [firmware/README.md](firmware/README.md)
 - `docs/` Bilder und Dokumentation
 
 ## Lizenz

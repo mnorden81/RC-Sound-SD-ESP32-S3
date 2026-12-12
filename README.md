@@ -5,9 +5,13 @@ Elektrisch ist es das Multiswitch-Sound-Modul ohne die acht Schaltausgänge.
 
 Autor: PiperPilot
 
-> **Stand v0.2 (2026-12-10): Entwurf.** Schaltplan, grobe Bauteilplatzierung und Bestückungsdruck, noch nicht geroutet, nicht gebaut, nicht getestet. Vor dem Layout ERC in KiCad ausführen und alle Modul-Footprints am echten Teil nachmessen.
+> **Stand Hardware v0.2 (2026-12-10):** Schaltplan, Bestückungsdruck und geroutete Platine. ERC ohne Fehler, DRC ohne Fehler, Gerber exportiert. Noch nicht gebaut, nicht getestet. Vor der Bestellung alle Modul-Footprints am echten Teil nachmessen.
+>
+> **Firmware:** die des RC-Multiswitch-Sound-ESP32-S3 ab v1.22, fertig im [PiperPilot Web-Flasher](https://mnorden81.github.io/PiperPilot-Web-Flasher/) (Modul „RC-Multiswitch-Sound“, die Platine wird automatisch erkannt). Details: [firmware/README.md](firmware/README.md).
 
 ![Schaltplan](docs/bilder/schaltplan-v0.1.png)
+
+*Bild: Schaltplan v0.1. Den Schaltplan gibt es auch als PDF: [`hardware/RC-Sound-SD-ESP32-S3.pdf`](hardware/RC-Sound-SD-ESP32-S3.pdf).*
 
 ## Aufbau
 | Teil | Aufgabe |

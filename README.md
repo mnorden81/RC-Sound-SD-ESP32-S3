@@ -13,6 +13,12 @@ Autor: PiperPilot
 
 *Bild: Schaltplan v0.1. Den Schaltplan gibt es auch als PDF: [`hardware/RC-Sound-SD-ESP32-S3.pdf`](hardware/RC-Sound-SD-ESP32-S3.pdf).*
 
+## Firmware-Video
+
+[![Firmware-Video Teil 3: Multiswitch-Sound (zum Abspielen anklicken)](https://github.com/mnorden81/RC-CRSF-Router-ESP32-S3/raw/main/docs/video/firmware/vorschau-teil3.jpg)](https://github.com/mnorden81/RC-CRSF-Router-ESP32-S3/blob/main/docs/video/firmware/PiperPilot_Firmware_Teil3_Multiswitch-Sound.mp4)
+
+Teil 3 zeigt den Multiswitch-Sound und das RC-Sound-SD mit Sprecher (ca. 2 Minuten): Ausgänge, Sounds von SD-Karte, MKan-Gruppen, Platine und Lua. Alle sechs Teile der Reihe „PiperPilot Firmware im Überblick“ liegen im Repo [RC-CRSF-Router-ESP32-S3](https://github.com/mnorden81/RC-CRSF-Router-ESP32-S3/tree/main/docs/video/firmware).
+
 ## Aufbau
 | Teil | Aufgabe |
 |---|---|

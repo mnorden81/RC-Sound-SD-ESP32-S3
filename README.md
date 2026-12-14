@@ -19,6 +19,14 @@ Autor: PiperPilot
 
 Teil 3 zeigt den Multiswitch-Sound und das RC-Sound-SD mit Sprecher (ca. 2 Minuten): Ausgänge, Sounds von SD-Karte, MKan-Gruppen, Platine und Lua. Alle sechs Teile der Reihe „PiperPilot Firmware im Überblick“ liegen im Repo [RC-CRSF-Router-ESP32-S3](https://github.com/mnorden81/RC-CRSF-Router-ESP32-S3/tree/main/docs/video/firmware).
 
+## Sound-Aufbereitung (im Browser)
+
+[Sound-Aufbereitung öffnen](https://raw.githack.com/mnorden81/RC-Multiswitch-Sound-ESP32-S3/main/werkzeuge/sound-aufbereitung.html#pcm) – prüft Audiodateien (WAV, MP3, M4A …) und wandelt sie passend für dieses Modul um (gleiche Einstellung wie beim Multiswitch-Sound: SD-Karte, PCM5102A). Ohne Installation, auch am Handy; nichts wird hochgeladen, alles läuft im Browser. Mit „SD-Karte öffnen“ (Chrome oder Edge) prüft und korrigiert die Seite alle Sounds im Hauptordner der Karte auf einmal; die Originale landen vorher im Ordner `Original-Sicherung` auf der Karte. Rechtefreie Testsounds gibt es per Knopf „Testsounds einfügen“. Mehr dazu im [README des Multiswitch-Sound](https://github.com/mnorden81/RC-Multiswitch-Sound-ESP32-S3#sound-aufbereitung-im-browser).
+
+## Funkspruch-Studio (eigene Sprüche erzeugen)
+
+[Anleitung Funkspruch-Studio](https://github.com/mnorden81/ESP32-Sound-Basis_Ziege-One/tree/main/werkzeuge/funkspruch-studio) (liegt im Repo ESP32-Sound-Basis_Ziege-One) – eigene Funksprüche und Durchsagen für Schiffsmodelle per Texteingabe erzeugen (lokal mit Piper und FFmpeg, Windows) und als passende WAV-Dateien für dieses Modul oder den EdgeTX-Sender exportieren.
+
 ## Aufbau
 | Teil | Aufgabe |
 |---|---|

@@ -39,6 +39,8 @@ Teil 3 zeigt den Multiswitch-Sound und das RC-Sound-SD mit Sprecher (ca. 2 Minut
 | CN4 | Lautsprecher 4-8 Ohm |
 | R1-R6 | 100 Ohm THT, Schutz der Port-Leitungen |
 
+**Anleitung S.Port-Kabel (LiPo-Sensor FLVSS):** Pinbild, Kabel mit Diode 1N4148 und 10 kΩ nach GND, Einstellung in Lua und WebUI: [Anleitung öffnen](https://raw.githack.com/mnorden81/RC-Sound-SD-ESP32-S3/main/docs/sport-kabel.html) (Datei [`docs/sport-kabel.html`](docs/sport-kabel.html)).
+
 ## Pinbelegung ESP32-S3-Zero
 | Funktion | GPIO |
 |---|---|

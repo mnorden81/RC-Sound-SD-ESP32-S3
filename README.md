@@ -35,7 +35,7 @@ Teil 3 zeigt den Multiswitch-Sound und das RC-Sound-SD mit Sprecher (ca. 2 Minut
 | TPA3118 HW-327 (J11) | Mono-Verstärker, 8-24 V, versorgt aus VLOAD |
 | microSD-Modul (J9) | Sounds auf SD-Karte, 3,3-V-Modul |
 | CN1 / J5 / J6 | Port A (Eingang, Empfänger), Port B, Port C: JST PH 4-polig, je als CRSF, S.Port oder GPS wählbar |
-| CN2 | VLOAD 8-12 V (3S) für den Verstärker, Sicherung im Kabel |
+| CN2 | XT30 (Stecker auf der Platine), VLOAD 12 V (3S) für den Verstärker, Sicherung im Kabel |
 | CN4 | Lautsprecher 4-8 Ohm |
 | R1-R6 | 100 Ohm THT, Schutz der Port-Leitungen |
 

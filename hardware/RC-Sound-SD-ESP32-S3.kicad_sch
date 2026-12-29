@@ -7,7 +7,7 @@
 	(title_block
 		(title "RC-Sound-SD-ESP32-S3 (ESP32-S3-Zero, PCM5102A, TPA3118, microSD)")
 		(date "2026-12-10")
-		(rev "v0.1")
+		(rev "v0.3")
 		(company "PiperPilot")
 		(comment 1 "Entwurf - vor Layout/Bestellung pruefen, ERC in KiCad ausfuehren")
 		(comment 2 "I2S: DOUT IO2, BCLK IO3, LRCK IO4 / SD: CS IO10, MOSI IO11, SCK IO12, MISO IO13")
@@ -558,7 +558,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Connector_JST:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal"
+			(property "Footprint" "Connector_AMASS:AMASS_XT30PW-M_1x02_P2.50mm_Horizontal"
 				(at 0 0 0)
 				(effects
 					(font
@@ -576,7 +576,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "Versorgung Verstaerker 8-12 V (3S), JST PH 2"
+			(property "Description" "Versorgung Verstaerker 8-12 V (3S), XT30PW-M (liegend)"
 				(at 0 0 0)
 				(effects
 					(font
@@ -5934,7 +5934,7 @@
 				)
 			)
 		)
-		(property "Value" "VLOAD 8-12V"
+		(property "Value" "XT30 12V"
 			(at 49.53 205 0)
 			(effects
 				(font
@@ -5942,7 +5942,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal"
+		(property "Footprint" "Connector_AMASS:AMASS_XT30PW-M_1x02_P2.50mm_Horizontal"
 			(at 49.53 199.39 0)
 			(effects
 				(font

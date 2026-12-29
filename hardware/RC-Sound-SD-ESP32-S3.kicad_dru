@@ -9,3 +9,9 @@
 (rule "Audio Mindestbreite"
 	(condition "A.NetClass == 'Audio'")
 	(constraint track_width (min 0.4mm)))
+
+# XT30-Umbau: 1 mm Abstand zwischen der Lastversorgung (VLOAD, 12 V) und allen
+# Logik-Netzen (+5V, UART, ESP-Signale), wie beim Multiswitch-Sound v0.11.
+(rule "VLOAD Abstand Logik"
+	(condition "A.NetName == '/VLOAD' && B.NetName != '' && (B.NetClass == 'Default' || B.NetClass == '5V')")
+	(constraint clearance (min 1.0mm)))

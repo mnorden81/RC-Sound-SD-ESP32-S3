@@ -1,4 +1,4 @@
-# Gehäuse für RC-Sound-SD-ESP32-S3 (Platine v0.2)
+# Gehäuse für RC-Sound-SD-ESP32-S3 (Platine v0.3)
 
 3D-druckbares Gehäuse aus Unterteil und Deckel. Die Maße stammen aus `hardware/RC-Sound-SD-ESP32-S3.kicad_pcb` (Platine 73,9 × 76 mm), die Bauteilhöhen sind Annahmen (siehe unten). Aufbau wie beim Gehäuse des RC-Multiswitch-Sound-ESP32-S3.
 
@@ -26,7 +26,7 @@
 ## Öffnungen
 - Oben (USB-Seite): USB-C des S3-Zero mit Tasche für dicke Stecker, Kopfhörer-Buchse des PCM5102A zum Testen (`KLINKE = False` = Wand geschlossen).
 - Rechts: CN1 Port A (CRSF), J5 Port B, J6 Port C, microSD-Karte mit Griffmulde.
-- Unten: CN4 Lautsprecher, CN2 Versorgung 8-12 V.
+- Unten: CN4 Lautsprecher, CN2 Versorgung 12 V (XT30PW). STL/STEP noch vom Stand v0.2, mit `python gehaeuse.py` neu erzeugen.
 - Links: 5 Lüftungsschlitze neben dem Verstärker.
 - Deckel: Fenster über dem S3-Zero (BOOT, RESET, Status-LED), 8 Lüftungsschlitze über dem TPA3118, vertiefte Beschriftung.
 

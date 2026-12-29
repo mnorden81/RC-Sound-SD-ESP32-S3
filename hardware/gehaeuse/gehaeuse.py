@@ -4,7 +4,7 @@
 # Koordinaten: X = KiCad-x - 108.06, Y = 166 - KiCad-y (Platinen-Ecke links unten = 0/0),
 # Z nach oben, Z = 0 = Unterseite Gehaeuseboden.
 # Waende (Sicht von oben, KiCad-Ansicht): oben = USB-C + Kopfhoerer, rechts = Port A/B/C + microSD,
-# unten = Lautsprecher (CN4) + Versorgung 8-12 V (CN2), links = geschlossen.
+# unten = Lautsprecher (CN4) + Versorgung 12 V (CN2, XT30PW), links = geschlossen.
 import os
 import cadquery as cq
 
@@ -75,8 +75,8 @@ OEFFNUNGEN = [
     ("J5 Port B",       "R", *kicad_span_y(126.05 - L, 135.95 + L), -0.2, 6.8),
     ("J6 Port C",       "R", *kicad_span_y(138.05 - L, 147.95 + L), -0.2, 6.8),
     ("microSD",         "R", *kicad_span_y(SD_Y - 8.0, SD_Y + 8.0), 1.8, 8.6),
-    ("CN4 Lautsprecher", "U", kx(162.54 - 0.8), kx(168.44 + 0.8), -0.2, 6.8),
-    ("CN2 8-12 V",      "U", kx(173.54 - 0.8), kx(179.44 + 0.8), -0.2, 6.8),
+    ("CN4 Lautsprecher", "U", kx(158.55 - 0.8), kx(164.45 + 0.8), -0.2, 6.8),
+    ("CN2 XT30 12 V",   "U", kx(169.4 - 0.6), kx(179.6 + 0.6), -0.2, 6.2),   # v0.3: XT30PW-M, Steckseite ca. 2 mm ueber dem Platinenrand
 ]
 if KLINKE:
     OEFFNUNGEN.append(("Kopfhoerer", "O", kx(KLINKE_X - 4.0), kx(KLINKE_X + 4.0), KLINKE_Z - 3.5, KLINKE_Z + 3.5))
@@ -92,7 +92,7 @@ def wand_schnitt(w, a, b, z0, z1, tiefe=1.0):
 SAEULEN = [(kx(x), ky(y)) for x, y in TPA_LOECHER]
 # zusaetzliche Stuetzen (nur aufliegen), Stellen ohne Loetpads
 STUETZEN = [(kx(110.0), ky(92.0)), (kx(180.4), ky(112.3)), (kx(110.0), ky(164.0)),
-            (kx(180.4), ky(164.0)), (kx(162.3), ky(91.8)), (kx(138.0), ky(108.0))]
+            (kx(181.0), ky(159.5)), (kx(162.3), ky(91.8)), (kx(138.0), ky(108.0))]
 
 def unterteil():
     b = rbox(OX0, OY0, 0, OX1, OY1, H_BASE, ECKE_R)
@@ -146,7 +146,7 @@ def deckel():
                            ("USB", kx(150.0), ky(116.5), 2.8, 0),
                            ("A", kx(178.0), ky(119.0), 3.0, 0), ("B", kx(178.0), ky(131.0), 3.0, 0),
                            ("C", kx(178.0), ky(143.0), 3.0, 0), ("SD", kx(176.0), ky(102.0), 3.0, 0),
-                           ("LS", kx(165.5), ky(160.0), 3.0, 0), ("8-12V", kx(176.5), ky(160.0), 2.6, 0)]:
+                           ("LS", kx(161.5), ky(160.0), 3.0, 0), ("12V", kx(174.5), ky(160.0), 3.0, 0)]:
         d = d.cut(txt(s, x, y, sz, r))
     return d
 
@@ -167,18 +167,18 @@ def platine_dummy():
         "tpa": fab(110.9, 125.98, 156.24, 160.95, TPA_Z, TPA_Z + 1.6),
         "tpaklemmen": fab(137.07, 129.86, 147.95, 139.71, TPA_Z + 1.6, TPA_Z + 11.6)
                       .union(fab(137.07, 142.81, 147.95, 152.66, TPA_Z + 1.6, TPA_Z + 11.6)),
-        "c1": cyl(kx(164.27), ky(143.0), T, T + 22, 5.0),
+        "c1": cyl(kx(164.27), ky(141.3), T, T + 22, 5.0),
         "c2": cyl(kx(145.86), ky(121.19), T, T + 12, 3.15),
-        "d1": fab(163.82, 150.7, 176.52, 154.3, 0, 3.6),
+        "d1": fab(158.5, 147.7, 171.2, 151.3, 0, 3.6),
     }
     for i, (x, y) in enumerate([(121.78, 130.9), (131.63, 130.9), (121.27, 155.25), (131.11, 155.25)]):
         t["tpaelko%d" % i] = cyl(kx(x), ky(y), T + TPA_Z + 1.6, T + TPA_Z + 13.6, 4.15)
     for i in range(6):
         t["r%d" % (i + 1)] = fab(161.0, 112.75 + 4 * i, 168.62, 115.25 + 4 * i, 0, 2.5)
     for ref, bb in {"cn1": (173.9, 114.05, 181.5, 123.95), "j5": (173.9, 126.05, 181.5, 135.95),
-                    "j6": (173.9, 138.05, 181.5, 147.95), "cn4": (162.54, 157.9, 168.44, 165.5),
-                    "cn2": (173.54, 157.9, 179.44, 165.5)}.items():
+                    "j6": (173.9, 138.05, 181.5, 147.95), "cn4": (158.55, 157.9, 164.45, 165.5)}.items():
         t[ref] = fab(*bb, 0, 6.0)
+    t["cn2"] = fab(169.4, 152.3, 179.6, 168.1, 0, 5.5)   # v0.3: XT30PW-M liegend
     return t
 
 if __name__ == "__main__":

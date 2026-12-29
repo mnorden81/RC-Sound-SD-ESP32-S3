@@ -1,5 +1,10 @@
 # Changelog
 
+## Hardware v0.3 (2026-12-29)
+- CN2 Versorgung 12 V (3S) jetzt XT30PW-M statt JST PH 2 (liegend, Steckseite ragt ca. 2 mm über den unteren Rand). 5 V weiter nur über die UART-Stecker.
+- CN4 4 mm nach links, D1 und C1 verschoben, VLOAD/Lautsprecher/Masse am Verstärker neu geroutet. DRC: 0 offene Verbindungen, keine Abstandsfehler; ERC: 0 Fehler.
+- Gehäuse-Skript angepasst (XT30-Öffnung, CN4, Stütze, Beschriftung "12V"). STL/STEP sind noch vom alten Stand und müssen mit `python gehaeuse.py` neu erzeugt werden.
+
 ## Gehäuse v1 (2026-12-10)
 - 3D-Druck-Gehäuse in hardware/gehaeuse/ (CadQuery-Skript, STL und STEP, Vorschau-Bilder): Außenmaß 82,9 x 86 x 34,6 mm, 4 M3-Dome durch die Löcher des TPA3118-Moduls, Öffnungen für USB, Kopfhörer, Port A/B/C, microSD, Lautsprecher und 8-12 V, Deckel mit Fenster über dem S3-Zero.
 

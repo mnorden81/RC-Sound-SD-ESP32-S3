@@ -1,9 +1,9 @@
-# RC-Sound-SD-ESP32-S3 Hardware (v0.2)
+# RC-Sound-SD-ESP32-S3 Hardware (v0.3)
 
 KiCad-Projekt: `RC-Sound-SD-ESP32-S3.kicad_pro` öffnen. Erstellt im KiCad-7-Format, KiCad 9 öffnet und aktualisiert es beim Speichern.
 Schaltplan als PDF: `RC-Sound-SD-ESP32-S3.pdf`.
 
-![Platzierung und Bestückungsdruck](../docs/bilder/platzierung-v0.2.png)
+![Platzierung und Bestückungsdruck](../docs/bilder/platzierung-v0.3.png)
 
 ## Teile
 | Ref | Teil | Footprint | Hinweis |
@@ -14,8 +14,8 @@ Schaltplan als PDF: `RC-Sound-SD-ESP32-S3.pdf`.
 | J9 | microSD-Modul 6-polig | RC-Sound-SD:Mod_microSD_SPI_THT | 3,3-V-Typ ohne 5-V-Regler, Pinfolge VCC CS MOSI SCK MISO GND am Modul prüfen |
 | CN1 | JST PH 4 horizontal | Connector_JST:JST_PH_S4B-PH-K_1x04_P2.00mm_Horizontal | Port A: 1 GND, 2 +5V, 3 RX, 4 TX (wie Multiswitch-Sound) |
 | J5, J6 | JST PH 4 horizontal | dto. | Port B/C: 1 GND, 2 +5V, 3 TX, 4 RX |
-| CN2 | JST PH 2 horizontal | Connector_JST:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal | VLOAD 8-12 V: 1 GND, 2 V+ |
-| CN4 | JST PH 2 horizontal | dto. | Lautsprecher 1 SPK+, 2 SPK- |
+| CN2 | XT30PW-M (Stecker, liegend) | Connector_AMASS:AMASS_XT30PW-M_1x02_P2.50mm_Horizontal | VLOAD 12 V (3S): 1 GND (-), 2 V+ (+). Steckseite ragt ca. 2 mm über den unteren Rand (wie Multiswitch-Sound v0.11) |
+| CN4 | JST PH 2 horizontal | Connector_JST:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal | Lautsprecher 1 SPK+, 2 SPK- |
 | R1-R6 | 100 Ohm, 1/4 W | Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal | R1/R2 Port A RX/TX, R3/R4 Port B, R5/R6 Port C |
 | D1 | P6KE15A | Diode_THT:D_DO-15_P12.70mm_Horizontal | TVS an VLOAD, Kathode an VLOAD |
 | C1 | 470 µF / 35 V | Capacitor_THT:CP_Radial_D10.0mm_P5.00mm | an VLOAD |
@@ -28,7 +28,7 @@ Symbole: Projekt-Bibliothek `RC-Sound-SD.kicad_sym` (über `sym-lib-table`), Foo
 - Audio: J2 L (Pin 10) -> `AUDIO_MONO` -> J11 IN. J2 G (7, 9) an GND, R (8) offen.
 - SD: `SD_CS` IO10, `SD_MOSI` IO11, `SD_SCK` IO12, `SD_MISO` IO13, VCC an +3V3 des ESP.
 - Ports: ESP-Seite `UA_*`, `UB_*`, `UC_*`, über R1-R6 an die Stecker (`PA_*`, `PB_*`, `PC_*`).
-- Versorgung: ESP und PCM5102A aus +5V von Port A (CN1). +5V liegt an allen drei Port-Steckern. Verstärker aus `VLOAD` (CN2).
+- Versorgung: ESP und PCM5102A aus +5V von Port A (CN1). +5V liegt an allen drei Port-Steckern. Verstärker aus `VLOAD` (CN2, XT30). Die 5 V kommen nur über die UART-Stecker, es gibt keinen eigenen 5-V-Anschluss.
 - IO1 und IO9 sind frei (Reserve, z. B. Leckagesensor).
 
 ## Netzklassen (Projekteinstellungen)
@@ -50,7 +50,7 @@ Regeldatei `RC-Sound-SD-ESP32-S3.kicad_dru`: DRC meldet VLOAD/Lautsprecher unter
 ## Bestückungsdruck (ab v0.2)
 - Oberseite: an jedem Port-Pin "-", "+", "RX", "TX", darüber PORT A (CRSF), PORT B, PORT C. RX/TX gelten aus Sicht der Platine: an RX kommt das TX-Signal des Gegenübers an.
 - Port A von unten (Pin 1, eckiges Pad) nach oben: - + RX TX. Port B/C: - + TX RX.
-- CN2: "- +" und "VLOAD 8-12V", CN4: "+ -" und "LS 4-8 Ohm".
+- CN2 (XT30): "-" und "+" am Footprint, daneben "CN2 12V". CN4: "+ -" und "LS 4-8 Ohm".
 - Jedes Bauteil mit Nummer und Wert (R1-R6 100R, C1 470u/35V, C2 100u/10V, D1 P6KE15A mit K an der Kathode), Module mit Namen, neben jedem ESP-Pin seine Funktion.
 - Unterseite: kleine Tabelle mit der Steckerbelegung.
 - Die Pin-Texte in den Footprints von J9 (0,6 mm) und J2 (0,7 mm) sind kleiner als 0,8 mm (DRC-Warnung text_height).
